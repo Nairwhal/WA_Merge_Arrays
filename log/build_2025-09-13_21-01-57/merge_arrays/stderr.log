@@ -1,0 +1,11 @@
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:80:[m[K [01;31m[Kerror: [m[Kconversion from ‘[01m[Krclcpp::Node[m[K’ to non-scalar type ‘[01m[Kstd::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ requested
+    5 |     std::shared_ptr<std_msgs::msg::Int32MultiArray> array1Subscriber = rclcpp::[01;31m[KNode("array1Subscriber")[m[K::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array1", [](const std_msgs::msg::Int32MultiArray::SharedPtr msg){});
+      |                                                                                [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:232:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+    5 | ription<std_msgs::msg::Int32MultiArray>("/input/array1", [](const std_msgs::msg::Int32MultiArray::SharedPtr msg){}[01;31m[K)[m[K;
+      |                                                                                                                   [01;31m[K^[m[K
+
+gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

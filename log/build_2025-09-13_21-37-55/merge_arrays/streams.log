@@ -1,0 +1,30 @@
+[0.006s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.036s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.047s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[1.118s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[1.118s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:7:194:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.118s]     7 | cription<std_msgs::msg::Int32MultiArray>("/input/array1", 10, []([01;35m[Kstd_msgs::msg::Int32MultiArray::SharedPtr msg[m[K) {});
+[1.118s]       |                                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[1.118s] 
+[1.137s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[1.137s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:12:17:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kspin(std::shared_ptr<rclcpp::Subscription<std_msgs::msg::Int32MultiArray_<std::allocator<void> >, std::allocator<void>, std_msgs::msg::Int32MultiArray_<std::allocator<void> >, std_msgs::msg::Int32MultiArray_<std::allocator<void> >, rclcpp::message_memory_strategy::MessageMemoryStrategy<std_msgs::msg::Int32MultiArray_<std::allocator<void> >, std::allocator<void> > > >&)[m[K’
+[1.137s]    12 |     [01;31m[Krclcpp::spin(array1Subscriber)[m[K;
+[1.137s]       |     [01;31m[K~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~[m[K
+[1.137s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[1.137s]                  from [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1[m[K:
+[1.137s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:45:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::spin(rclcpp::node_interfaces::NodeBaseInterface::SharedPtr)[m[K’
+[1.137s]    45 | [01;36m[Kspin[m[K(rclcpp::node_interfaces::NodeBaseInterface::SharedPtr node_ptr);
+[1.137s]       | [01;36m[K^~~~[m[K
+[1.137s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:45:60:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kshared_ptr<[01;32m[Krclcpp::Subscription<std_msgs::msg::Int32MultiArray_<std::allocator<void> >, std::allocator<void>, std_msgs::msg::Int32MultiArray_<std::allocator<void> >, std_msgs::msg::Int32MultiArray_<std::allocator<void> >, rclcpp::message_memory_strategy::MessageMemoryStrategy<std_msgs::msg::Int32MultiArray_<std::allocator<void> >, std::allocator<void> > >[m[K>[m[K’ to ‘[01m[Kshared_ptr<[01;32m[Krclcpp::node_interfaces::NodeBaseInterface[m[K>[m[K’
+[1.137s]    45 | spin([01;36m[Krclcpp::node_interfaces::NodeBaseInterface::SharedPtr node_ptr[m[K);
+[1.137s]       |      [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[1.137s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:49:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::spin(rclcpp::Node::SharedPtr)[m[K’
+[1.137s]    49 | [01;36m[Kspin[m[K(rclcpp::Node::SharedPtr node_ptr);
+[1.137s]       | [01;36m[K^~~~[m[K
+[1.137s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:49:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kshared_ptr<[01;32m[Krclcpp::Subscription<std_msgs::msg::Int32MultiArray_<std::allocator<void> >, std::allocator<void>, std_msgs::msg::Int32MultiArray_<std::allocator<void> >, std_msgs::msg::Int32MultiArray_<std::allocator<void> >, rclcpp::message_memory_strategy::MessageMemoryStrategy<std_msgs::msg::Int32MultiArray_<std::allocator<void> >, std::allocator<void> > >[m[K>[m[K’ to ‘[01m[Kshared_ptr<[01;32m[Krclcpp::Node[m[K>[m[K’
+[1.137s]    49 | spin([01;36m[Krclcpp::Node::SharedPtr node_ptr[m[K);
+[1.137s]       |      [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[2.223s] gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+[2.223s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+[2.224s] gmake: *** [Makefile:146: all] Error 2
+[2.225s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16

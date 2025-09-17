@@ -1,0 +1,23 @@
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:29:[m[K [01;31m[Kerror: [m[K‘[01m[Karray1Node[m[K’ was not declared in this scope
+    8 |     auto array1Subscriber = [01;31m[Karray1Node[m[K->create_subscription<std_msgs::msg::Int32MultiArray>("/input/array1", 10, [](std_msgs::msg::Int32MultiArray::SharedPtr msg) {});
+      |                             [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:91:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+    8 |     auto array1Subscriber = array1Node->create_subscription<std_msgs::msg::Int32MultiArray[01;31m[K>[m[K("/input/array1", 10, [](std_msgs::msg::Int32MultiArray::SharedPtr msg) {});
+      |                                                                                           [01;31m[K^[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:93:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+    8 |     auto array1Subscriber = array1Node->create_subscription<std_msgs::msg::Int32MultiArray>([01;35m[K"/input/array1"[m[K, 10, [](std_msgs::msg::Int32MultiArray::SharedPtr msg) {});
+      |                                                                                             [01;35m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:159:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    8 | cription<std_msgs::msg::Int32MultiArray>("/input/array1", 10, []([01;35m[Kstd_msgs::msg::Int32MultiArray::SharedPtr msg[m[K) {});
+      |                                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:165:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+    8 | cription<std_msgs::msg::Int32MultiArray>("/input/array1", 10, [](std_msgs::msg::Int32MultiArray::SharedPtr msg) {[01;35m[K}[m[K);
+      |                                                                                                                  [01;35m[K^[m[K
+
+gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

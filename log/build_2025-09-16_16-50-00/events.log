@@ -1,0 +1,75 @@
+[0.000000] (-) TimerEvent: {}
+[0.000226] (merge_arrays) JobQueued: {'identifier': 'merge_arrays', 'dependencies': OrderedDict()}
+[0.000375] (merge_arrays) JobStarted: {'identifier': 'merge_arrays'}
+[0.004435] (merge_arrays) JobProgress: {'identifier': 'merge_arrays', 'progress': 'cmake'}
+[0.004752] (merge_arrays) JobProgress: {'identifier': 'merge_arrays', 'progress': 'build'}
+[0.005076] (merge_arrays) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nairwhal/ros2_ws/build/merge_arrays', '--', '-j16', '-l16'], 'cwd': '/home/nairwhal/ros2_ws/build/merge_arrays', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nairwhal'), ('SSH_CLIENT', '10.138.121.37 49927 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/nairwhal'), ('OLDPWD', '/home/nairwhal'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/nairwhal/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nairwhal'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ISAAC_ROS_WS', '/home/nairwhal/workspaces/isaac_ros-dev/'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/nairwhal/ros2_ws/install/merge_arrays:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/nairwhal/ros2_ws/build/merge_arrays'), ('SSH_CONNECTION', '10.138.121.37 49927 10.143.134.24 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/nairwhal/ros2_ws/install/merge_arrays:/opt/ros/humble')]), 'shell': False}
+[0.036385] (merge_arrays) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target merge_arrays_node\x1b[0m\n'}
+[0.046855] (merge_arrays) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o\x1b[0m\n'}
+[0.099937] (-) TimerEvent: {}
+[0.200100] (-) TimerEvent: {}
+[0.300265] (-) TimerEvent: {}
+[0.400430] (-) TimerEvent: {}
+[0.500604] (-) TimerEvent: {}
+[0.600771] (-) TimerEvent: {}
+[0.700940] (-) TimerEvent: {}
+[0.801109] (-) TimerEvent: {}
+[0.901287] (-) TimerEvent: {}
+[1.001465] (-) TimerEvent: {}
+[1.093899] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.094079] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:14:93:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Node::create_publisher<std_msgs::msg::Int32MultiArray>(const char [14])\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.094143] (merge_arrays) StderrLine: {'line': b'   14 |     auto outputPublisher = \x1b[01;31m\x1b[KarrayMergerNode->create_publisher<std_msgs::msg::Int32MultiArray>("/output/array")\x1b[m\x1b[K;\n'}
+[1.094194] (merge_arrays) StderrLine: {'line': b'      |                            \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.094240] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[1.094343] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[1.094392] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.094434] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.094474] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.094532] (merge_arrays) StderrLine: {'line': b'  195 |   \x1b[01;36m\x1b[Kcreate_publisher\x1b[m\x1b[K(\n'}
+[1.094577] (merge_arrays) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.094619] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.094662] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:14:93:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 3 arguments, 1 provided\n'}
+[1.094705] (merge_arrays) StderrLine: {'line': b'   14 |     auto outputPublisher = \x1b[01;36m\x1b[KarrayMergerNode->create_publisher<std_msgs::msg::Int32MultiArray>("/output/array")\x1b[m\x1b[K;\n'}
+[1.094747] (merge_arrays) StderrLine: {'line': b'      |                            \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.094789] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[1.094831] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:18:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KoutputPublisher\x1b[m\x1b[K\xe2\x80\x99 is not captured\n'}
+[1.094874] (merge_arrays) StderrLine: {'line': b'   18 |         \x1b[01;31m\x1b[KoutputPublisher\x1b[m\x1b[K->publish(mergedMsg);\n'}
+[1.094916] (merge_arrays) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.094958] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:15:90:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kthe lambda has no capture-default\n'}
+[1.095079] (merge_arrays) StderrLine: {'line': b'   15 |     auto outputPublisherCallback = [numOfArrays, &arrayMsgs, &mergedMsg, &outputPublisher\x1b[01;36m\x1b[K]\x1b[m\x1b[K(size_t arrayNum, std_msgs::msg::Int32MultiArray::SharedPtr msg) {\n'}
+[1.095123] (merge_arrays) StderrLine: {'line': b'      |                                                                                          \x1b[01;36m\x1b[K^\x1b[m\x1b[K\n'}
+[1.095165] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:14:10:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K<typeprefixerror>outputPublisher\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[1.095208] (merge_arrays) StderrLine: {'line': b'   14 |     auto \x1b[01;36m\x1b[KoutputPublisher\x1b[m\x1b[K = arrayMergerNode->create_publisher<std_msgs::msg::Int32MultiArray>("/output/array");\n'}
+[1.095250] (merge_arrays) StderrLine: {'line': b'      |          \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.095291] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.095334] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:22:99:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>(const char*, main(int, char**)::<lambda(std_msgs::msg::Int32MultiArray_<std::allocator<void> >::SharedPtr)>)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.095405] (merge_arrays) StderrLine: {'line': b'   22 |         arraySubscribers[i] = \x1b[01;31m\x1b[KarrayMergerNode->create_subscription<std_msgs::msg::Int32MultiArray>("/input/array" + (i + 1), [i, &outputPublisherCallback](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {\x1b[m\x1b[K\n'}
+[1.095453] (merge_arrays) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.095496] (merge_arrays) StderrLine: {'line': b'   23 | \x1b[01;31m\x1b[K                outputPublisherCallback(i, msg);\x1b[m\x1b[K\n'}
+[1.095535] (merge_arrays) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K                                                   \n'}
+[1.095574] (merge_arrays) StderrLine: {'line': b'   24 | \x1b[01;31m\x1b[K        })\x1b[m\x1b[K;\n'}
+[1.095616] (merge_arrays) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K~~\x1b[m\x1b[K                                                                                         \n'}
+[1.095654] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[1.095693] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[1.095732] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.095770] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.095808] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.095852] (merge_arrays) StderrLine: {'line': b'  219 |   \x1b[01;36m\x1b[Kcreate_subscription\x1b[m\x1b[K(\n'}
+[1.095891] (merge_arrays) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.095930] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.095973] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:22:99:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 5 arguments, 2 provided\n'}
+[1.096014] (merge_arrays) StderrLine: {'line': b'   22 |         arraySubscribers[i] = \x1b[01;36m\x1b[KarrayMergerNode->create_subscription<std_msgs::msg::Int32MultiArray>("/input/array" + (i + 1), [i, &outputPublisherCallback](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {\x1b[m\x1b[K\n'}
+[1.096054] (merge_arrays) StderrLine: {'line': b'      |                               \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.096093] (merge_arrays) StderrLine: {'line': b'   23 | \x1b[01;36m\x1b[K                outputPublisherCallback(i, msg);\x1b[m\x1b[K\n'}
+[1.096131] (merge_arrays) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K                                                   \n'}
+[1.096169] (merge_arrays) StderrLine: {'line': b'   24 | \x1b[01;36m\x1b[K        })\x1b[m\x1b[K;\n'}
+[1.096207] (merge_arrays) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K~~\x1b[m\x1b[K                                                                                         \n'}
+[1.101523] (-) TimerEvent: {}
+[1.201670] (-) TimerEvent: {}
+[1.292959] (merge_arrays) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1\n'}
+[1.293213] (merge_arrays) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2\n'}
+[1.293526] (merge_arrays) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[1.295163] (merge_arrays) CommandEnded: {'returncode': 2}
+[1.301224] (merge_arrays) JobEnded: {'identifier': 'merge_arrays', 'rc': 2}
+[1.301726] (-) TimerEvent: {}
+[1.311432] (-) EventReactorShutdown: {}

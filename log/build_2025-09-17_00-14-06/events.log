@@ -1,0 +1,743 @@
+[0.000000] (-) TimerEvent: {}
+[0.000249] (merge_arrays) JobQueued: {'identifier': 'merge_arrays', 'dependencies': OrderedDict()}
+[0.000371] (merge_arrays) JobStarted: {'identifier': 'merge_arrays'}
+[0.005884] (merge_arrays) JobProgress: {'identifier': 'merge_arrays', 'progress': 'cmake'}
+[0.006750] (merge_arrays) JobProgress: {'identifier': 'merge_arrays', 'progress': 'build'}
+[0.007100] (merge_arrays) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nairwhal/ros2_ws/build/merge_arrays', '--', '-j16', '-l16'], 'cwd': '/home/nairwhal/ros2_ws/build/merge_arrays', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nairwhal'), ('SSH_CLIENT', '10.138.12.200 49848 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/nairwhal'), ('OLDPWD', '/home/nairwhal'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nairwhal'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ISAAC_ROS_WS', '/home/nairwhal/workspaces/isaac_ros-dev/'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/nairwhal/ros2_ws/build/merge_arrays'), ('SSH_CONNECTION', '10.138.12.200 49848 10.138.13.16 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.092374] (merge_arrays) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target merge_arrays_node\x1b[0m\n'}
+[0.099949] (-) TimerEvent: {}
+[0.126213] (merge_arrays) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o\x1b[0m\n'}
+[0.200029] (-) TimerEvent: {}
+[0.300175] (-) TimerEvent: {}
+[0.400329] (-) TimerEvent: {}
+[0.500489] (-) TimerEvent: {}
+[0.600651] (-) TimerEvent: {}
+[0.700807] (-) TimerEvent: {}
+[0.800959] (-) TimerEvent: {}
+[0.901114] (-) TimerEvent: {}
+[1.001272] (-) TimerEvent: {}
+[1.101433] (-) TimerEvent: {}
+[1.201606] (-) TimerEvent: {}
+[1.301791] (-) TimerEvent: {}
+[1.359519] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:17:8:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected initializer before \xe2\x80\x98\x1b[01m\x1b[Kinsert\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.359641] (merge_arrays) StderrLine: {'line': b'   17 | size_t \x1b[01;31m\x1b[Kinsert\x1b[m\x1b[K(std::vector<int32_arr> &currentSmallests, int32_arr &newNum) {\n'}
+[1.359691] (merge_arrays) StderrLine: {'line': b'      |        \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[1.368184] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[1.368294] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:16:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KarraysMsgs\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[KarrayMsgs\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[1.368344] (merge_arrays) StderrLine: {'line': b'   55 |             if(\x1b[01;31m\x1b[KarraysMsgs\x1b[m\x1b[K[i] != nullptr && arrayMsgs[i]->data != nullptr && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.368387] (merge_arrays) StderrLine: {'line': b'      |                \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.368424] (merge_arrays) StderrLine: {'line': b'      |                \x1b[32m\x1b[KarrayMsgs\x1b[m\x1b[K\n'}
+[1.368955] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:63:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno match for \xe2\x80\x98\x1b[01m\x1b[Koperator!=\x1b[m\x1b[K\xe2\x80\x99 (operand types are \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kstd::nullptr_t\x1b[m\x1b[K\xe2\x80\x99)\n'}
+[1.369038] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && \x1b[01;31m\x1b[KarrayMsgs[i]->data != nullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.369087] (merge_arrays) StderrLine: {'line': b'      |                                            \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.369661] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[1.369728] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:63\x1b[m\x1b[K,\n'}
+[1.369771] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.369809] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.369842] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1171:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _IteratorL, class _IteratorR, class _Container> bool __gnu_cxx::operator!=(const __gnu_cxx::__normal_iterator<_IteratorL, _Container>&, const __gnu_cxx::__normal_iterator<_IteratorR, _Container>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.369876] (merge_arrays) StderrLine: {'line': b' 1171 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const __normal_iterator<_IteratorL, _Container>& __lhs,\n'}
+[1.369909] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.369941] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1171:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.369973] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst __gnu_cxx::__normal_iterator<_IteratorL, _Container>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.370364] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.370407] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.370439] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[1.370469] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:63\x1b[m\x1b[K,\n'}
+[1.370500] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.370529] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.370557] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1179:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Iterator, class _Container> bool __gnu_cxx::operator!=(const __gnu_cxx::__normal_iterator<_Iterator, _Container>&, const __gnu_cxx::__normal_iterator<_Iterator, _Container>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.370665] (merge_arrays) StderrLine: {'line': b' 1179 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const __normal_iterator<_Iterator, _Container>& __lhs,\n'}
+[1.370844] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.370872] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1179:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.370900] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst __gnu_cxx::__normal_iterator<_Iterator, _Container>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.371020] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.371047] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.371075] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/x86_64-linux-gnu/c++/11/bits/c++allocator.h:33\x1b[m\x1b[K,\n'}
+[1.371277] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/allocator.h:46\x1b[m\x1b[K,\n'}
+[1.371311] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:64\x1b[m\x1b[K,\n'}
+[1.371342] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.371372] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.371404] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/ext/new_allocator.h:190:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Up> bool __gnu_cxx::operator!=(const __gnu_cxx::new_allocator<int>&, const __gnu_cxx::new_allocator<_Tp>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.371515] (merge_arrays) StderrLine: {'line': b'  190 |         \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const new_allocator&, const new_allocator<_Up>&)\n'}
+[1.371547] (merge_arrays) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.371580] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/ext/new_allocator.h:190:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.371613] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types \xe2\x80\x98\x1b[01m\x1b[Kconst __gnu_cxx::new_allocator<_Tp>\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::nullptr_t\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.371644] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.371676] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.371706] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:64\x1b[m\x1b[K,\n'}
+[1.371737] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:63\x1b[m\x1b[K,\n'}
+[1.371768] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.371798] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.371829] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_pair.h:496:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _T1, class _T2> constexpr bool std::operator!=(const std::pair<_T1, _T2>&, const std::pair<_T1, _T2>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.371861] (merge_arrays) StderrLine: {'line': b'  496 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const pair<_T1, _T2>& __x, const pair<_T1, _T2>& __y)\n'}
+[1.371892] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.371923] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_pair.h:496:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.371954] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::pair<_T1, _T2>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.371986] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.372017] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.372048] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[1.372153] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:63\x1b[m\x1b[K,\n'}
+[1.372190] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.372306] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.372406] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:432:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Iterator> constexpr bool std::operator!=(const std::reverse_iterator<_Iterator>&, const std::reverse_iterator<_Iterator>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.372434] (merge_arrays) StderrLine: {'line': b'  432 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const reverse_iterator<_Iterator>& __x,\n'}
+[1.372460] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.372486] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:432:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.372700] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::reverse_iterator<_Iterator>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.372728] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.372754] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.372780] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[1.372886] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:63\x1b[m\x1b[K,\n'}
+[1.372912] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.372937] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.372963] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:471:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _IteratorL, class _IteratorR> constexpr bool std::operator!=(const std::reverse_iterator<_Iterator>&, const std::reverse_iterator<_IteratorR>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.372989] (merge_arrays) StderrLine: {'line': b'  471 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const reverse_iterator<_IteratorL>& __x,\n'}
+[1.373016] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.373042] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:471:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.373068] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::reverse_iterator<_Iterator>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.373095] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.373122] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.373228] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[1.373254] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:63\x1b[m\x1b[K,\n'}
+[1.373284] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.373310] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.373335] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1602:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _IteratorL, class _IteratorR> constexpr bool std::operator!=(const std::move_iterator<_IteratorL>&, const std::move_iterator<_IteratorR>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.373361] (merge_arrays) StderrLine: {'line': b' 1602 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const move_iterator<_IteratorL>& __x,\n'}
+[1.373387] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.373413] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1602:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.373438] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::move_iterator<_IteratorL>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.373544] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.373691] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.373714] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/stl_algobase.h:67\x1b[m\x1b[K,\n'}
+[1.373737] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:63\x1b[m\x1b[K,\n'}
+[1.373759] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.373782] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.373804] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1661:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Iterator> constexpr bool std::operator!=(const std::move_iterator<_IteratorL>&, const std::move_iterator<_IteratorL>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.373827] (merge_arrays) StderrLine: {'line': b' 1661 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const move_iterator<_Iterator>& __x,\n'}
+[1.373853] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.373875] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_iterator.h:1661:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.373900] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::move_iterator<_IteratorL>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.373925] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.373948] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.373971] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:64\x1b[m\x1b[K,\n'}
+[1.373993] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.374016] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.374038] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/allocator.h:225:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _T1, class _T2> bool std::operator!=(const std::allocator<_Tp1>&, const std::allocator<_T2>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.374061] (merge_arrays) StderrLine: {'line': b'  225 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const allocator<_T1>&, const allocator<_T2>&)\n'}
+[1.374083] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.374106] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/allocator.h:225:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.374128] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::allocator<_Tp1>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.374153] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.374176] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.374198] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/tuple:39\x1b[m\x1b[K,\n'}
+[1.374221] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:37\x1b[m\x1b[K,\n'}
+[1.374243] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:76\x1b[m\x1b[K,\n'}
+[1.374270] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.374292] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.374315] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/array:305:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, long unsigned int _Nm> bool std::operator!=(const std::array<_Tp, _Nm>&, const std::array<_Tp, _Nm>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.374338] (merge_arrays) StderrLine: {'line': b'  305 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const array<_Tp, _Nm>& __one, const array<_Tp, _Nm>& __two)\n'}
+[1.374360] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.374384] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/array:305:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.374409] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::array<_Tp, _Nm>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.374434] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.374457] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.374481] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:37\x1b[m\x1b[K,\n'}
+[1.374506] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:76\x1b[m\x1b[K,\n'}
+[1.374529] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.374552] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.374575] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/tuple:1579:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class ... _TElements, class ... _UElements> constexpr bool std::operator!=(const std::tuple<_Tps ...>&, const std::tuple<_UTypes ...>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.374598] (merge_arrays) StderrLine: {'line': b' 1579 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const tuple<_TElements...>& __t,\n'}
+[1.374623] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.374645] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/tuple:1579:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.374670] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::tuple<_Tps ...>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.374695] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.374718] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.374740] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:76\x1b[m\x1b[K,\n'}
+[1.374763] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.374785] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.374808] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:774:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class _Dp, class _Up, class _Ep> bool std::operator!=(const std::unique_ptr<_Tp, _Dp>&, const std::unique_ptr<_Up, _Ep>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.374831] (merge_arrays) StderrLine: {'line': b'  774 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const unique_ptr<_Tp, _Dp>& __x,\n'}
+[1.374853] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.374878] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:774:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.374900] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::unique_ptr<_Tp, _Dp>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.374923] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.374946] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.374968] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:76\x1b[m\x1b[K,\n'}
+[1.374991] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.375013] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.375035] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:781:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class _Dp> bool std::operator!=(const std::unique_ptr<_Tp, _Dp>&, std::nullptr_t)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.375058] (merge_arrays) StderrLine: {'line': b'  781 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const unique_ptr<_Tp, _Dp>& __x, nullptr_t) noexcept\n'}
+[1.375083] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.375105] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:781:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.375129] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::unique_ptr<_Tp, _Dp>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.375152] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.375175] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.375198] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:76\x1b[m\x1b[K,\n'}
+[1.375220] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.375242] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.375265] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:787:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class _Dp> bool std::operator!=(std::nullptr_t, const std::unique_ptr<_Tp, _Dp>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.375288] (merge_arrays) StderrLine: {'line': b'  787 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(nullptr_t, const unique_ptr<_Tp, _Dp>& __x) noexcept\n'}
+[1.375312] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.375335] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unique_ptr.h:787:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.375357] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types \xe2\x80\x98\x1b[01m\x1b[Kconst std::unique_ptr<_Tp, _Dp>\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::nullptr_t\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.375384] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.375407] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.375433] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/iosfwd:40\x1b[m\x1b[K,\n'}
+[1.375459] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:52\x1b[m\x1b[K,\n'}
+[1.375500] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:77\x1b[m\x1b[K,\n'}
+[1.375523] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.375545] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.375568] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/postypes.h:227:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _StateT> bool std::operator!=(const std::fpos<_StateT>&, const std::fpos<_StateT>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.375590] (merge_arrays) StderrLine: {'line': b'  227 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const fpos<_StateT>& __lhs, const fpos<_StateT>& __rhs)\n'}
+[1.375629] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.375655] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/postypes.h:227:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.375681] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::fpos<_StateT>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.375710] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.375736] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.375762] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:53\x1b[m\x1b[K,\n'}
+[1.375788] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:77\x1b[m\x1b[K,\n'}
+[1.375850] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.375876] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.375902] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1441:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp1, class _Tp2, __gnu_cxx::_Lock_policy _Lp> bool std::operator!=(const std::__shared_ptr<_Tp1, _Lp>&, const std::__shared_ptr<_Tp2, _Lp>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.375943] (merge_arrays) StderrLine: {'line': b' 1441 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const __shared_ptr<_Tp1, _Lp>& __a,\n'}
+[1.375966] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.375989] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1441:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.376011] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::__shared_ptr<_Tp1, _Lp>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.376035] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.376057] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.376080] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:53\x1b[m\x1b[K,\n'}
+[1.376102] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:77\x1b[m\x1b[K,\n'}
+[1.376125] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.376147] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.376170] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1447:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, __gnu_cxx::_Lock_policy _Lp> bool std::operator!=(const std::__shared_ptr<_Tp, _Lp>&, std::nullptr_t)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.376198] (merge_arrays) StderrLine: {'line': b' 1447 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const __shared_ptr<_Tp, _Lp>& __a, nullptr_t) noexcept\n'}
+[1.376223] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.376258] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1447:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.376284] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::__shared_ptr<_Tp, _Lp>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.376313] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.376336] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.376358] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:53\x1b[m\x1b[K,\n'}
+[1.376380] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/memory:77\x1b[m\x1b[K,\n'}
+[1.376404] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.376426] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.376449] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1452:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, __gnu_cxx::_Lock_policy _Lp> bool std::operator!=(std::nullptr_t, const std::__shared_ptr<_Tp, _Lp>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.376471] (merge_arrays) StderrLine: {'line': b' 1452 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(nullptr_t, const __shared_ptr<_Tp, _Lp>& __a) noexcept\n'}
+[1.376493] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.376516] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr_base.h:1452:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.376538] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types \xe2\x80\x98\x1b[01m\x1b[Kconst std::__shared_ptr<_Tp, _Lp>\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::nullptr_t\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.376561] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.376583] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.376605] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:77\x1b[m\x1b[K,\n'}
+[1.376628] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.376652] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.376674] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:470:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class _Up> bool std::operator!=(const std::shared_ptr<_Tp>&, const std::shared_ptr<_Tp>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.376696] (merge_arrays) StderrLine: {'line': b'  470 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const shared_ptr<_Tp>& __a, const shared_ptr<_Up>& __b) noexcept\n'}
+[1.376719] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.376741] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:470:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.376763] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::shared_ptr<_Tp>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.376786] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.376808] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.376831] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:77\x1b[m\x1b[K,\n'}
+[1.376855] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.376878] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.376900] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:476:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp> bool std::operator!=(const std::shared_ptr<_Tp>&, std::nullptr_t)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.376923] (merge_arrays) StderrLine: {'line': b'  476 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const shared_ptr<_Tp>& __a, nullptr_t) noexcept\n'}
+[1.376945] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.376968] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:476:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.376990] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::shared_ptr<_Tp>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.377017] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.377041] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.377064] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:77\x1b[m\x1b[K,\n'}
+[1.377086] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.377108] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.377131] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:482:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp> bool std::operator!=(std::nullptr_t, const std::shared_ptr<_Tp>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.377153] (merge_arrays) StderrLine: {'line': b'  482 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(nullptr_t, const shared_ptr<_Tp>& __a) noexcept\n'}
+[1.377176] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.377198] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:482:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.377221] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types \xe2\x80\x98\x1b[01m\x1b[Kconst std::shared_ptr<_Tp>\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::nullptr_t\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.377243] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.377269] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.377292] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:48\x1b[m\x1b[K,\n'}
+[1.377316] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[1.377339] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[1.377363] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[1.377385] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[1.377408] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[1.377430] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[1.377453] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.377475] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.377497] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/string_view:570:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits> constexpr bool std::operator!=(std::basic_string_view<_CharT, _Traits>, std::basic_string_view<_CharT, _Traits>)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.377521] (merge_arrays) StderrLine: {'line': b'  570 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(basic_string_view<_CharT, _Traits> __x,\n'}
+[1.377543] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.377565] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/string_view:570:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.377588] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99 is not derived from \xe2\x80\x98\x1b[01m\x1b[Kstd::basic_string_view<_CharT, _Traits>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.377611] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.377634] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.377657] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:48\x1b[m\x1b[K,\n'}
+[1.377679] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[1.377702] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[1.377724] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[1.377747] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[1.377769] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[1.377792] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[1.377814] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.377837] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.377859] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/string_view:576:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits> constexpr bool std::operator!=(std::basic_string_view<_CharT, _Traits>, std::__type_identity_t<std::basic_string_view<_CharT, _Traits> >)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.377885] (merge_arrays) StderrLine: {'line': b'  576 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(basic_string_view<_CharT, _Traits> __x,\n'}
+[1.377908] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.377932] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/string_view:576:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.377955] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99 is not derived from \xe2\x80\x98\x1b[01m\x1b[Kstd::basic_string_view<_CharT, _Traits>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.377977] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.378000] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.378023] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:48\x1b[m\x1b[K,\n'}
+[1.378046] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[1.378068] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[1.378090] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[1.378112] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[1.378135] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[1.378157] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[1.378179] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.378205] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.378227] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/string_view:583:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits> constexpr bool std::operator!=(std::__type_identity_t<std::basic_string_view<_CharT, _Traits> >, std::basic_string_view<_CharT, _Traits>)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.378250] (merge_arrays) StderrLine: {'line': b'  583 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(__type_identity_t<basic_string_view<_CharT, _Traits>> __x,\n'}
+[1.378277] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.378299] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/string_view:583:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.378321] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types \xe2\x80\x98\x1b[01m\x1b[Kstd::basic_string_view<_CharT, _Traits>\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::nullptr_t\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.378344] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.378368] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.378391] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[1.378414] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[1.378436] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[1.378459] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[1.378481] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[1.378503] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[1.378526] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.378548] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.378571] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6302:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits, class _Alloc> bool std::operator!=(const std::__cxx11::basic_string<_CharT, _Traits, _Allocator>&, const std::__cxx11::basic_string<_CharT, _Traits, _Allocator>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.378594] (merge_arrays) StderrLine: {'line': b' 6302 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const basic_string<_CharT, _Traits, _Alloc>& __lhs,\n'}
+[1.378617] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.378640] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6302:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.378662] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::__cxx11::basic_string<_CharT, _Traits, _Allocator>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.378686] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.378728] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.378753] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[1.378776] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[1.378798] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[1.378821] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[1.378843] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[1.378865] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[1.378888] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.378914] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.378937] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6315:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits, class _Alloc> bool std::operator!=(const _CharT*, const std::__cxx11::basic_string<_CharT, _Traits, _Allocator>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.378960] (merge_arrays) StderrLine: {'line': b' 6315 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const _CharT* __lhs,\n'}
+[1.378984] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.379007] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6315:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.379030] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types \xe2\x80\x98\x1b[01m\x1b[Kconst _CharT*\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.379053] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.379077] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.379100] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[1.379123] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/stdexcept:39\x1b[m\x1b[K,\n'}
+[1.379145] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/system_error:41\x1b[m\x1b[K,\n'}
+[1.379168] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[1.379190] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[1.379213] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[1.379235] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.379258] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.379284] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6327:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits, class _Alloc> bool std::operator!=(const std::__cxx11::basic_string<_CharT, _Traits, _Allocator>&, const _CharT*)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.379307] (merge_arrays) StderrLine: {'line': b' 6327 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const basic_string<_CharT, _Traits, _Alloc>& __lhs,\n'}
+[1.379330] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.379352] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6327:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.379374] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::__cxx11::basic_string<_CharT, _Traits, _Allocator>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.379399] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.379422] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.379445] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/future:47\x1b[m\x1b[K,\n'}
+[1.379468] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[1.379490] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.379513] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.379536] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/std_function.h:737:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Res, class ... _Args> bool std::operator!=(const std::function<_Res(_ArgTypes ...)>&, std::nullptr_t)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.379561] (merge_arrays) StderrLine: {'line': b'  737 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const function<_Res(_Args...)>& __f, nullptr_t) noexcept\n'}
+[1.379585] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.379608] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/std_function.h:737:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.379633] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::function<_Res(_ArgTypes ...)>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.379657] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.379679] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.379704] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/future:47\x1b[m\x1b[K,\n'}
+[1.379726] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[1.379748] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.379771] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.379793] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/std_function.h:743:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Res, class ... _Args> bool std::operator!=(std::nullptr_t, const std::function<_Res(_ArgTypes ...)>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.379816] (merge_arrays) StderrLine: {'line': b'  743 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(nullptr_t, const function<_Res(_Args...)>& __f) noexcept\n'}
+[1.379839] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.379861] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/std_function.h:743:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.379885] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types \xe2\x80\x98\x1b[01m\x1b[Kconst std::function<_Res(_ArgTypes ...)>\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::nullptr_t\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.379907] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.379930] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.379955] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/set:61\x1b[m\x1b[K,\n'}
+[1.379977] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:21\x1b[m\x1b[K,\n'}
+[1.380000] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.380022] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.380045] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.380067] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_set.h:1030:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Key, class _Compare, class _Alloc> bool std::operator!=(const std::set<_Key, _Compare, _Allocator>&, const std::set<_Key, _Compare, _Allocator>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.380090] (merge_arrays) StderrLine: {'line': b' 1030 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const set<_Key, _Compare, _Alloc>& __x,\n'}
+[1.380112] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.380134] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_set.h:1030:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.380157] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::set<_Key, _Compare, _Allocator>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.380180] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.380209] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.380232] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/set:62\x1b[m\x1b[K,\n'}
+[1.380254] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:21\x1b[m\x1b[K,\n'}
+[1.380277] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.380303] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.380325] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.380351] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_multiset.h:1016:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Key, class _Compare, class _Alloc> bool std::operator!=(const std::multiset<_Key, _Compare, _Allocator>&, const std::multiset<_Key, _Compare, _Allocator>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.380375] (merge_arrays) StderrLine: {'line': b' 1016 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const multiset<_Key, _Compare, _Alloc>& __x,\n'}
+[1.380398] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.380420] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_multiset.h:1016:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.380445] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::multiset<_Key, _Compare, _Allocator>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.380468] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.380490] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.380513] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/unordered_map:47\x1b[m\x1b[K,\n'}
+[1.380535] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:23\x1b[m\x1b[K,\n'}
+[1.380557] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.380579] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.380601] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.380623] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_map.h:2141:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Key, class _Tp, class _Hash, class _Pred, class _Alloc> bool std::operator!=(const std::unordered_map<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>&, const std::unordered_map<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.380646] (merge_arrays) StderrLine: {'line': b' 2141 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const unordered_map<_Key, _Tp, _Hash, _Pred, _Alloc>& __x,\n'}
+[1.380668] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.380690] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_map.h:2141:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.380712] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::unordered_map<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.380736] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.380760] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.380783] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/unordered_map:47\x1b[m\x1b[K,\n'}
+[1.380805] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:23\x1b[m\x1b[K,\n'}
+[1.380827] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.380849] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.380871] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.380893] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_map.h:2155:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Key, class _Tp, class _Hash, class _Pred, class _Alloc> bool std::operator!=(const std::unordered_multimap<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>&, const std::unordered_multimap<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.380918] (merge_arrays) StderrLine: {'line': b' 2155 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const unordered_multimap<_Key, _Tp, _Hash, _Pred, _Alloc>& __x,\n'}
+[1.380940] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.380962] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_map.h:2155:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.380985] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::unordered_multimap<_Key1, _Tp1, _Hash1, _Pred1, _Alloc1>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.381011] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.381036] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.381060] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/vector:67\x1b[m\x1b[K,\n'}
+[1.381082] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/functional:62\x1b[m\x1b[K,\n'}
+[1.381104] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13\x1b[m\x1b[K,\n'}
+[1.381126] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/algorithm:74\x1b[m\x1b[K,\n'}
+[1.381148] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18\x1b[m\x1b[K,\n'}
+[1.381170] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.381193] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.381215] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.381238] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.381260] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_vector.h:1937:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class _Alloc> bool std::operator!=(const std::vector<_Tp, _Alloc>&, const std::vector<_Tp, _Alloc>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.381283] (merge_arrays) StderrLine: {'line': b' 1937 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const vector<_Tp, _Alloc>& __x, const vector<_Tp, _Alloc>& __y)\n'}
+[1.381305] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.381328] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_vector.h:1937:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.381350] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types \xe2\x80\x98\x1b[01m\x1b[Kconst std::vector<_Tp, _Alloc>\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::nullptr_t\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.381373] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.381395] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.381417] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/locale_facets.h:48\x1b[m\x1b[K,\n'}
+[1.381440] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/basic_ios.h:37\x1b[m\x1b[K,\n'}
+[1.381462] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ios:44\x1b[m\x1b[K,\n'}
+[1.381484] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ostream:38\x1b[m\x1b[K,\n'}
+[1.381507] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/iostream:39\x1b[m\x1b[K,\n'}
+[1.381529] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:22\x1b[m\x1b[K,\n'}
+[1.381551] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.381573] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.381595] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.381617] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.381639] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/streambuf_iterator.h:232:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _CharT, class _Traits> bool std::operator!=(const std::istreambuf_iterator<_CharT, _Traits>&, const std::istreambuf_iterator<_CharT, _Traits>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.381662] (merge_arrays) StderrLine: {'line': b'  232 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const istreambuf_iterator<_CharT, _Traits>& __a,\n'}
+[1.381684] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.381706] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/streambuf_iterator.h:232:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.381730] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::istreambuf_iterator<_CharT, _Traits>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.381753] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.381775] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.381801] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/list:63\x1b[m\x1b[K,\n'}
+[1.381823] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:23\x1b[m\x1b[K,\n'}
+[1.381847] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.381869] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.381891] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.381913] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.381936] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_list.h:2092:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class _Alloc> bool std::operator!=(const std::__cxx11::list<_Tp, _Alloc>&, const std::__cxx11::list<_Tp, _Alloc>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.381959] (merge_arrays) StderrLine: {'line': b' 2092 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const list<_Tp, _Alloc>& __x, const list<_Tp, _Alloc>& __y)\n'}
+[1.381981] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.382003] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_list.h:2092:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.382025] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::__cxx11::list<_Tp, _Alloc>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.382049] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.382071] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.382094] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/map:61\x1b[m\x1b[K,\n'}
+[1.382116] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:24\x1b[m\x1b[K,\n'}
+[1.382138] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.382160] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.382183] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.382205] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.382227] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_map.h:1508:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Key, class _Tp, class _Compare, class _Alloc> bool std::operator!=(const std::map<_Key, _Tp, _Compare, _Allocator>&, const std::map<_Key, _Tp, _Compare, _Allocator>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.382250] (merge_arrays) StderrLine: {'line': b' 1508 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const map<_Key, _Tp, _Compare, _Alloc>& __x,\n'}
+[1.382272] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.382294] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_map.h:1508:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.382317] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::map<_Key, _Tp, _Compare, _Allocator>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.382340] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.382362] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.382385] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/map:62\x1b[m\x1b[K,\n'}
+[1.382407] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:24\x1b[m\x1b[K,\n'}
+[1.382429] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.382451] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.382473] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.382497] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.382519] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_multimap.h:1173:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Key, class _Tp, class _Compare, class _Alloc> bool std::operator!=(const std::multimap<_Key, _Tp, _Compare, _Allocator>&, const std::multimap<_Key, _Tp, _Compare, _Allocator>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.382544] (merge_arrays) StderrLine: {'line': b' 1173 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const multimap<_Key, _Tp, _Compare, _Alloc>& __x,\n'}
+[1.382569] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.382591] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_multimap.h:1173:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.382614] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::multimap<_Key, _Tp, _Compare, _Allocator>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.382638] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.382660] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.382682] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/unordered_set:47\x1b[m\x1b[K,\n'}
+[1.382704] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:26\x1b[m\x1b[K,\n'}
+[1.382726] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34\x1b[m\x1b[K,\n'}
+[1.382748] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.382770] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.382793] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.382815] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.382837] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_set.h:1811:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Value, class _Hash, class _Pred, class _Alloc> bool std::operator!=(const std::unordered_set<_Value1, _Hash1, _Pred1, _Alloc1>&, const std::unordered_set<_Value1, _Hash1, _Pred1, _Alloc1>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.382860] (merge_arrays) StderrLine: {'line': b' 1811 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const unordered_set<_Value, _Hash, _Pred, _Alloc>& __x,\n'}
+[1.382882] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.382904] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_set.h:1811:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.382927] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::unordered_set<_Value1, _Hash1, _Pred1, _Alloc1>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.382951] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.382974] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.382996] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/unordered_set:47\x1b[m\x1b[K,\n'}
+[1.383018] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:26\x1b[m\x1b[K,\n'}
+[1.383040] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34\x1b[m\x1b[K,\n'}
+[1.383062] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.383086] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.383108] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.383130] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.383152] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_set.h:1825:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Value, class _Hash, class _Pred, class _Alloc> bool std::operator!=(const std::unordered_multiset<_Value1, _Hash1, _Pred1, _Alloc1>&, const std::unordered_multiset<_Value1, _Hash1, _Pred1, _Alloc1>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.383178] (merge_arrays) StderrLine: {'line': b' 1825 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const unordered_multiset<_Value, _Hash, _Pred, _Alloc>& __x,\n'}
+[1.383200] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.383222] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/unordered_set.h:1825:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.383244] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::unordered_multiset<_Value1, _Hash1, _Pred1, _Alloc1>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.383270] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.383293] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.383315] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:23\x1b[m\x1b[K,\n'}
+[1.383337] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[1.383359] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[1.383381] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[1.383403] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[1.383425] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[1.383448] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[1.383470] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.383492] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.383514] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.383536] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.383560] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1054:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class _Up> constexpr std::__optional_ne_t<_Tp, _Up> std::operator!=(const std::optional<_Tp>&, const std::optional<_Up>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.383582] (merge_arrays) StderrLine: {'line': b' 1054 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const optional<_Tp>& __lhs, const optional<_Up>& __rhs)\n'}
+[1.383611] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.383640] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1054:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.383663] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::optional<_Tp>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.383687] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.383709] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.383731] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:23\x1b[m\x1b[K,\n'}
+[1.383753] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[1.383778] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[1.383800] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[1.383823] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[1.383845] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[1.383867] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[1.383891] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.383913] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.383935] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.383957] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.383979] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1121:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp> constexpr bool std::operator!=(const std::optional<_Tp>&, std::nullopt_t)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.384001] (merge_arrays) StderrLine: {'line': b' 1121 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const optional<_Tp>& __lhs, nullopt_t) noexcept\n'}
+[1.384024] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.384046] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1121:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.384072] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::optional<_Tp>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.384097] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.384119] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.384142] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:23\x1b[m\x1b[K,\n'}
+[1.384164] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[1.384186] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[1.384217] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[1.384239] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[1.384262] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[1.384286] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[1.384327] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.384366] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.384404] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.384442] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.384481] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1126:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp> constexpr bool std::operator!=(std::nullopt_t, const std::optional<_Tp>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.384520] (merge_arrays) StderrLine: {'line': b' 1126 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(nullopt_t, const optional<_Tp>& __rhs) noexcept\n'}
+[1.384559] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.384597] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1126:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.384635] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types \xe2\x80\x98\x1b[01m\x1b[Kconst std::optional<_Tp>\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::nullptr_t\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.384675] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.384715] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.384754] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:23\x1b[m\x1b[K,\n'}
+[1.384792] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[1.384830] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[1.384869] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[1.384909] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[1.384948] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[1.384987] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[1.385025] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.385064] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.385103] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.385141] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.385179] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1185:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class _Up> constexpr std::__optional_ne_t<_Tp, _Up> std::operator!=(const std::optional<_Tp>&, const _Up&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.385219] (merge_arrays) StderrLine: {'line': b' 1185 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const optional<_Tp>& __lhs, const _Up& __rhs)\n'}
+[1.385257] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.385296] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1185:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.385338] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::optional<_Tp>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.385380] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.385419] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.385457] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:23\x1b[m\x1b[K,\n'}
+[1.385496] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[1.385535] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[1.385575] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[1.385613] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[1.385651] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[1.385689] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[1.385728] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.385766] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.385804] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.385842] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.385880] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1191:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class _Up> constexpr std::__optional_ne_t<_Up, _Tp> std::operator!=(const _Up&, const std::optional<_Tp>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.385919] (merge_arrays) StderrLine: {'line': b' 1191 |     \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const _Up& __lhs, const optional<_Tp>& __rhs)\n'}
+[1.385958] (merge_arrays) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.385996] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/optional:1191:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.386034] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  mismatched types \xe2\x80\x98\x1b[01m\x1b[Kconst std::optional<_Tp>\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::nullptr_t\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.386073] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.386112] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.386150] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:28\x1b[m\x1b[K,\n'}
+[1.386191] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[1.386229] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[1.386267] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[1.386305] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[1.386344] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[1.386382] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[1.386420] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.386461] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.386499] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.386537] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.386576] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/variant:1233:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class ... _Types> constexpr bool std::operator!=(const std::variant<_Types ...>&, const std::variant<_Types ...>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.386615] (merge_arrays) StderrLine: {'line': b' 1233 |   \x1b[01;36m\x1b[K_VARIANT_RELATION_FUNCTION_TEMPLATE\x1b[m\x1b[K(!=, not_equal)\n'}
+[1.386653] (merge_arrays) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.386692] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/variant:1233:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[1.386733] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:55:66:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} is not derived from \xe2\x80\x98\x1b[01m\x1b[Kconst std::variant<_Types ...>\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.386774] (merge_arrays) StderrLine: {'line': b'   55 |             if(arraysMsgs[i] != nullptr && arrayMsgs[i]->data != \x1b[01;36m\x1b[Knullptr\x1b[m\x1b[K && sizeof(arrayMsgs[i]->data) > 0) {\n'}
+[1.386813] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.386851] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:64\x1b[m\x1b[K,\n'}
+[1.386890] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[1.386927] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.386966] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/allocator.h:209:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kbool std::operator!=(const std::allocator<int>&, const std::allocator<int>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.387004] (merge_arrays) StderrLine: {'line': b'  209 |       \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const allocator&, const allocator&) _GLIBCXX_NOTHROW\n'}
+[1.387043] (merge_arrays) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.387081] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/allocator.h:209:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kconst std::allocator<int>&\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.387121] (merge_arrays) StderrLine: {'line': b'  209 |       operator!=(\x1b[01;36m\x1b[Kconst allocator&\x1b[m\x1b[K, const allocator&) _GLIBCXX_NOTHROW\n'}
+[1.387159] (merge_arrays) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.387198] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/mutex:42\x1b[m\x1b[K,\n'}
+[1.387236] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/future:38\x1b[m\x1b[K,\n'}
+[1.387277] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18\x1b[m\x1b[K,\n'}
+[1.387315] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.387353] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.387392] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/system_error:416:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kbool std::operator!=(const std::error_code&, const std::error_code&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.387431] (merge_arrays) StderrLine: {'line': b'  416 |   \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const error_code& __lhs, const error_code& __rhs) noexcept\n'}
+[1.387470] (merge_arrays) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.387510] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/system_error:416:32:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kconst std::error_code&\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.387550] (merge_arrays) StderrLine: {'line': b'  416 |   operator!=(\x1b[01;36m\x1b[Kconst error_code& __lhs\x1b[m\x1b[K, const error_code& __rhs) noexcept\n'}
+[1.387589] (merge_arrays) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[1.387627] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/system_error:421:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kbool std::operator!=(const std::error_code&, const std::error_condition&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.387665] (merge_arrays) StderrLine: {'line': b'  421 |   \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const error_code& __lhs, const error_condition& __rhs) noexcept\n'}
+[1.387704] (merge_arrays) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.387742] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/system_error:421:32:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kconst std::error_code&\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.387782] (merge_arrays) StderrLine: {'line': b'  421 |   operator!=(\x1b[01;36m\x1b[Kconst error_code& __lhs\x1b[m\x1b[K, const error_condition& __rhs) noexcept\n'}
+[1.387820] (merge_arrays) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[1.387858] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/system_error:426:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kbool std::operator!=(const std::error_condition&, const std::error_code&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.387898] (merge_arrays) StderrLine: {'line': b'  426 |   \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const error_condition& __lhs, const error_code& __rhs) noexcept\n'}
+[1.387936] (merge_arrays) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.387974] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/system_error:426:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kconst std::error_condition&\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.388020] (merge_arrays) StderrLine: {'line': b'  426 |   operator!=(\x1b[01;36m\x1b[Kconst error_condition& __lhs\x1b[m\x1b[K, const error_code& __rhs) noexcept\n'}
+[1.388061] (merge_arrays) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[1.388099] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/system_error:431:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kbool std::operator!=(const std::error_condition&, const std::error_condition&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.388138] (merge_arrays) StderrLine: {'line': b'  431 |   \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(const error_condition& __lhs,\n'}
+[1.388176] (merge_arrays) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.388223] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/system_error:431:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kconst std::error_condition&\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.388265] (merge_arrays) StderrLine: {'line': b'  431 |   operator!=(\x1b[01;36m\x1b[Kconst error_condition& __lhs\x1b[m\x1b[K,\n'}
+[1.388303] (merge_arrays) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[1.388341] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:22\x1b[m\x1b[K,\n'}
+[1.388380] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.388418] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.388457] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.388495] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/thread:66:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kbool std::operator!=(std::thread::id, std::thread::id)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.388535] (merge_arrays) StderrLine: {'line': b'   66 |   \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(thread::id __x, thread::id __y) noexcept\n'}
+[1.388573] (merge_arrays) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.388611] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/thread:66:25:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kstd::thread::id\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.388651] (merge_arrays) StderrLine: {'line': b'   66 |   operator!=(\x1b[01;36m\x1b[Kthread::id __x\x1b[m\x1b[K, thread::id __y) noexcept\n'}
+[1.388689] (merge_arrays) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[1.388730] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:28\x1b[m\x1b[K,\n'}
+[1.388768] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[1.388806] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[1.388845] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[1.388885] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[1.388923] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[1.388961] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[1.389000] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.389038] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.389077] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.389115] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.389154] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/variant:1271:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kconstexpr bool std::operator!=(std::monostate, std::monostate)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.389192] (merge_arrays) StderrLine: {'line': b' 1271 |   constexpr bool \x1b[01;36m\x1b[Koperator\x1b[m\x1b[K!=(monostate, monostate) noexcept { return false; }\n'}
+[1.389230] (merge_arrays) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[1.389273] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/variant:1271:29:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::_data_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kstd::monostate\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.389313] (merge_arrays) StderrLine: {'line': b' 1271 |   constexpr bool operator!=(\x1b[01;36m\x1b[Kmonostate\x1b[m\x1b[K, monostate) noexcept { return false; }\n'}
+[1.389357] (merge_arrays) StderrLine: {'line': b'      |                             \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[1.389396] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:56:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kinsert\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kassert\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[1.389437] (merge_arrays) StderrLine: {'line': b'   56 |                 \x1b[01;31m\x1b[Kinsert\x1b[m\x1b[K(currentSmallests, int32_arr(arrayMsgs[i]->data[0], i, 0));\n'}
+[1.389478] (merge_arrays) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[1.389516] (merge_arrays) StderrLine: {'line': b'      |                 \x1b[32m\x1b[Kassert\x1b[m\x1b[K\n'}
+[1.389555] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:67:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int32_arr>::erase(int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.389594] (merge_arrays) StderrLine: {'line': b'   67 |             \x1b[01;31m\x1b[KcurrentSmallests.erase(0)\x1b[m\x1b[K;\n'}
+[1.389632] (merge_arrays) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[1.389671] (merge_arrays) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/vector:67\x1b[m\x1b[K,\n'}
+[1.389710] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/functional:62\x1b[m\x1b[K,\n'}
+[1.389751] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13\x1b[m\x1b[K,\n'}
+[1.389790] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/algorithm:74\x1b[m\x1b[K,\n'}
+[1.389829] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18\x1b[m\x1b[K,\n'}
+[1.389868] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[1.389907] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[1.389945] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[1.389983] (merge_arrays) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1\x1b[m\x1b[K:\n'}
+[1.390022] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_vector.h:1430:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<_Tp, _Alloc>::iterator std::vector<_Tp, _Alloc>::erase(std::vector<_Tp, _Alloc>::const_iterator) [with _Tp = int32_arr; _Alloc = std::allocator<int32_arr>; std::vector<_Tp, _Alloc>::iterator = std::vector<int32_arr>::iterator; std::vector<_Tp, _Alloc>::const_iterator = std::vector<int32_arr>::const_iterator]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.390065] (merge_arrays) StderrLine: {'line': b' 1430 |       \x1b[01;36m\x1b[Kerase\x1b[m\x1b[K(const_iterator __position)\n'}
+[1.390104] (merge_arrays) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[1.390142] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_vector.h:1430:28:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int32_arr>::const_iterator\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.390181] (merge_arrays) StderrLine: {'line': b' 1430 |       erase(\x1b[01;36m\x1b[Kconst_iterator __position\x1b[m\x1b[K)\n'}
+[1.390220] (merge_arrays) StderrLine: {'line': b'      |             \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.390259] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_vector.h:1457:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<_Tp, _Alloc>::iterator std::vector<_Tp, _Alloc>::erase(std::vector<_Tp, _Alloc>::const_iterator, std::vector<_Tp, _Alloc>::const_iterator) [with _Tp = int32_arr; _Alloc = std::allocator<int32_arr>; std::vector<_Tp, _Alloc>::iterator = std::vector<int32_arr>::iterator; std::vector<_Tp, _Alloc>::const_iterator = std::vector<int32_arr>::const_iterator]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.390303] (merge_arrays) StderrLine: {'line': b' 1457 |       \x1b[01;36m\x1b[Kerase\x1b[m\x1b[K(const_iterator __first, const_iterator __last)\n'}
+[1.390342] (merge_arrays) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[1.390380] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stl_vector.h:1457:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 2 arguments, 1 provided\n'}
+[1.390419] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:68:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kinsert\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kassert\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[1.390459] (merge_arrays) StderrLine: {'line': b'   68 |             \x1b[01;31m\x1b[Kinsert\x1b[m\x1b[K(currentSmallests, temp);\n'}
+[1.390499] (merge_arrays) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[1.390539] (merge_arrays) StderrLine: {'line': b'      |             \x1b[32m\x1b[Kassert\x1b[m\x1b[K\n'}
+[1.401869] (-) TimerEvent: {}
+[1.502036] (-) TimerEvent: {}
+[1.602204] (-) TimerEvent: {}
+[1.702363] (-) TimerEvent: {}
+[1.802514] (-) TimerEvent: {}
+[1.902664] (-) TimerEvent: {}
+[2.002820] (-) TimerEvent: {}
+[2.102981] (-) TimerEvent: {}
+[2.203148] (-) TimerEvent: {}
+[2.303338] (-) TimerEvent: {}
+[2.403504] (-) TimerEvent: {}
+[2.496695] (merge_arrays) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1\n'}
+[2.496939] (merge_arrays) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2\n'}
+[2.497182] (merge_arrays) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[2.499342] (merge_arrays) CommandEnded: {'returncode': 2}
+[2.503706] (-) TimerEvent: {}
+[2.509833] (merge_arrays) JobEnded: {'identifier': 'merge_arrays', 'rc': 2}
+[2.520107] (-) EventReactorShutdown: {}

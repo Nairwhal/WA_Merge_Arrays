@@ -1,0 +1,24 @@
+[0.008s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.109s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.148s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[1.391s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:6:37:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[KcurrentSmallests[m[K’
+[1.391s]     6 | size_t insert(&std::vector<int32_t> [01;31m[KcurrentSmallests[m[K, int32_t newNum) {
+[1.391s]       |                                     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[1.391s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:6:63:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[KnewNum[m[K’
+[1.391s]     6 | size_t insert(&std::vector<int32_t> currentSmallests, int32_t [01;31m[KnewNum[m[K) {
+[1.391s]       |                                                               [01;31m[K^~~~~~[m[K
+[1.391s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:6:69:[m[K [01;31m[Kerror: [m[Kexpression list treated as compound expression in initializer [[01;31m[K-fpermissive[m[K]
+[1.391s]     6 | size_t insert(&std::vector<int32_t> currentSmallests, int32_t newNum[01;31m[K)[m[K {
+[1.391s]       |                                                                     [01;31m[K^[m[K
+[1.399s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[1.399s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:48:26:[m[K [01;31m[Kerror: [m[K‘[01m[KmergedArr[m[K’ was not declared in this scope; did you mean ‘[01m[KmergedArray[m[K’?
+[1.399s]    48 |         mergedMsg.data = [01;31m[KmergedArr[m[K;
+[1.399s]       |                          [01;31m[K^~~~~~~~~[m[K
+[1.399s]       |                          [32m[KmergedArray[m[K
+[1.402s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:50:40:[m[K [01;31m[Kerror: [m[K‘[01m[KmergedSize[m[K’ was not declared in this scope
+[1.402s]    50 |         mergedMsg.layout.dim[0].size = [01;31m[KmergedSize[m[K;
+[1.402s]       |                                        [01;31m[K^~~~~~~~~~[m[K
+[2.526s] gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+[2.526s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+[2.526s] gmake: *** [Makefile:146: all] Error 2
+[2.528s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16

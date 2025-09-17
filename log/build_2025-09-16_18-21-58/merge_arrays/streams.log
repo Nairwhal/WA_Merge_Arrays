@@ -1,0 +1,40 @@
+[0.006s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.037s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.047s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[1.121s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[1.121s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:22:47:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+[1.121s]    22 |             mergedSize += sizeof(arrayMsgs[i].[01;31m[Kdata[m[K) / sizeof(arrayMsgs[i].data[0]);
+[1.121s]       |                                               [01;31m[K^~~~[m[K
+[1.121s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:22:75:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+[1.121s]    22 | edSize += sizeof(arrayMsgs[i].data) / sizeof(arrayMsgs[i].[01;31m[Kdata[m[K[0]);
+[1.121s]       |                                                           [01;31m[K^~~~[m[K
+[1.121s] 
+[1.124s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:28:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kint32[m[K’ was not declared in this scope
+[1.124s]    28 |             [01;31m[Kint32[m[K smallestNum = Int32.MaxValue;
+[1.124s]       |             [01;31m[K^~~~~[m[K
+[1.124s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:31:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+[1.124s]    31 |               if(arrayIndices[j] >= sizeof(arrayMsgs[j].[01;31m[Kdata[m[K) / sizeof(arrayMsgs[j].data[0])) {
+[1.124s]       |                                                         [01;31m[K^~~~[m[K
+[1.124s] 
+[1.124s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:31:87:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+[1.124s]    31 | s[j] >= sizeof(arrayMsgs[j].data) / sizeof(arrayMsgs[j].[01;31m[Kdata[m[K[0])) {
+[1.124s]       |                                                         [01;31m[K^~~~[m[K
+[1.124s] 
+[1.124s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:35:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+[1.124s]    35 |                 if(arrayMsgs[j].[01;31m[Kdata[m[K[arrayIndices[j]] < smallestNum) {
+[1.124s]       |                                 [01;31m[K^~~~[m[K
+[1.127s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:35:57:[m[K [01;31m[Kerror: [m[K‘[01m[KsmallestNum[m[K’ was not declared in this scope; did you mean ‘[01m[KsmallestIndex[m[K’?
+[1.127s]    35 |                 if(arrayMsgs[j].data[arrayIndices[j]] < [01;31m[KsmallestNum[m[K) {
+[1.127s]       |                                                         [01;31m[K^~~~~~~~~~~[m[K
+[1.127s]       |                                                         [32m[KsmallestIndex[m[K
+[1.127s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:36:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+[1.127s]    36 |                     smallestNum = arrayMsgs[j].[01;31m[Kdata[m[K[arrayIndices[j]];
+[1.127s]       |                                                [01;31m[K^~~~[m[K
+[1.130s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:41:33:[m[K [01;31m[Kerror: [m[K‘[01m[KsmallestNum[m[K’ was not declared in this scope; did you mean ‘[01m[KsmallestIndex[m[K’?
+[1.130s]    41 |             mergedMsg.data[i] = [01;31m[KsmallestNum[m[K;
+[1.130s]       |                                 [01;31m[K^~~~~~~~~~~[m[K
+[1.130s]       |                                 [32m[KsmallestIndex[m[K
+[2.268s] gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+[2.268s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+[2.268s] gmake: *** [Makefile:146: all] Error 2
+[2.270s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16

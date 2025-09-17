@@ -1,0 +1,6 @@
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Ksize_t insertArr(std::vector<int32_arr>&, int32_arr)[m[K’:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:23:37:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator<[m[K’ (operand types are ‘[01m[K__gnu_cxx::__alloc_traits<std::allocator<int32_arr>, int32_arr>::value_type[m[K’ {aka ‘[01m[Kint32_arr[m[K’} and ‘[01m[Kint32_arr[m[K’)
+   23 |         if(currentSmallests[middle] < newNum) {
+gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

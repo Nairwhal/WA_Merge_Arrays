@@ -1,0 +1,21 @@
+[35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:28:26:[m[K [01;31m[Kerror: [m[Kfound ‘[01m[K:[m[K’ in nested-name-specifier, expected ‘[01m[K::[m[K’
+   28 |             std_msgs::msg[01;31m[K:[m[KInt32 smallestNum = Int32.MaxValue;
+      |                          [01;31m[K^[m[K
+      |                          [32m[K::[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:28:27:[m[K [01;31m[Kerror: [m[K‘[01m[KInt32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   28 |             std_msgs::msg:[01;31m[KInt32[m[K smallestNum = Int32.MaxValue;
+      |                           [01;31m[K^~~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:35:58:[m[K [01;31m[Kerror: [m[K‘[01m[KsmallestNum[m[K’ was not declared in this scope; did you mean ‘[01m[KsmallestIndex[m[K’?
+   35 |                if(arrayMsgs[j]->data[arrayIndices[j]] < [01;31m[KsmallestNum[m[K) {
+      |                                                         [01;31m[K^~~~~~~~~~~[m[K
+      |                                                         [32m[KsmallestIndex[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:41:33:[m[K [01;31m[Kerror: [m[K‘[01m[KsmallestNum[m[K’ was not declared in this scope; did you mean ‘[01m[KsmallestIndex[m[K’?
+   41 |             mergedMsg.data[i] = [01;31m[KsmallestNum[m[K;
+      |                                 [01;31m[K^~~~~~~~~~~[m[K
+      |                                 [32m[KsmallestIndex[m[K
+gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

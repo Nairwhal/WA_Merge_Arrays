@@ -1,0 +1,20 @@
+[35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Ksize_t insert(std::vector<int>&, int32_t)[m[K’:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:25:[m[K [01;31m[Kerror: [m[K‘[01m[KsizeOf[m[K’ is not a member of ‘[01m[Kstd[m[K’; did you mean ‘[01m[Ksize_t[m[K’?
+    8 |     size_t right = std::[01;31m[KsizeOf[m[K(currentSmallests) / std::sizeOf(int32_t) - 1;
+      |                         [01;31m[K^~~~~~[m[K
+      |                         [32m[Ksize_t[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:57:[m[K [01;31m[Kerror: [m[K‘[01m[KsizeOf[m[K’ is not a member of ‘[01m[Kstd[m[K’; did you mean ‘[01m[Ksize_t[m[K’?
+    8 |     size_t right = std::sizeOf(currentSmallests) / std::[01;31m[KsizeOf[m[K(int32_t) - 1;
+      |                                                         [01;31m[K^~~~~~[m[K
+      |                                                         [32m[Ksize_t[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:71:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+    8 |     size_t right = std::sizeOf(currentSmallests) / std::sizeOf(int32_t[01;31m[K)[m[K - 1;
+      |                                                                       [01;31m[K^[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:21:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass std::vector<int>[m[K’ has no member named ‘[01m[Kpush[m[K’
+   21 |     currentSmallests.[01;31m[Kpush[m[K(middle, newNum);
+      |                      [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

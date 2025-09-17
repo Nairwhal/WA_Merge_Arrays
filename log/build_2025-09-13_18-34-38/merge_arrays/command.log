@@ -1,0 +1,6 @@
+Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/nairwhal/ros2_ws/src/merge_arrays -DCMAKE_INSTALL_PREFIX=/home/nairwhal/ros2_ws/install/merge_arrays
+Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/nairwhal/ros2_ws/src/merge_arrays -DCMAKE_INSTALL_PREFIX=/home/nairwhal/ros2_ws/install/merge_arrays
+Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nairwhal/ros2_ws/build/merge_arrays
+Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nairwhal/ros2_ws/build/merge_arrays

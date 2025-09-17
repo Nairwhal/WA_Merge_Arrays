@@ -1,0 +1,19 @@
+[0.006s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.035s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.045s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[1.118s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[1.118s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:36:109:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+[1.118s]    36 | | arrayIndices[j] >= sizeof(arrayMsgs[j]->data) / sizeof(int32_t[01;31m[K)[m[K {
+[1.119s]       |                                                                 [01;31m[K^[m[K
+[1.119s] 
+[1.119s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:36:110:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K{[m[K’ token
+[1.119s]    36 | | arrayIndices[j] >= sizeof(arrayMsgs[j]->data) / sizeof(int32_t)[01;31m[K [m[K[32m[K{[m[K
+[1.119s]       |                                                                  [01;31m[K^[m[K[32m[K~[m[K
+[1.119s]       |                                                                  [32m[K)[m[K
+[1.119s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:44:13:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K}[m[K’ token
+[1.119s]    44 |             [01;31m[K}[m[K
+[1.119s]       |             [01;31m[K^[m[K
+[2.255s] gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+[2.256s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+[2.256s] gmake: *** [Makefile:146: all] Error 2
+[2.258s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16

@@ -1,0 +1,36 @@
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:14:51:[m[K [01;31m[Kerror: [m[K‘[01m[Karray1Msg[m[K’ was not declared in this scope; did you mean ‘[01m[KarrayMsgs[m[K’?
+   14 |     auto outputPublisherCallback = [numOfArrays, &[01;31m[Karray1Msg[m[K, &array2Msg, &outputPublisher](size_t arrayNum, std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+      |                                                   [01;31m[K^~~~~~~~~[m[K
+      |                                                   [32m[KarrayMsgs[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:14:63:[m[K [01;31m[Kerror: [m[K‘[01m[Karray2Msg[m[K’ was not declared in this scope; did you mean ‘[01m[KarrayMsgs[m[K’?
+   14 |     auto outputPublisherCallback = [numOfArrays, &array1Msg, &[01;31m[Karray2Msg[m[K, &outputPublisher](size_t arrayNum, std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+      |                                                               [01;31m[K^~~~~~~~~[m[K
+      |                                                               [32m[KarrayMsgs[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:15:9:[m[K [01;31m[Kerror: [m[K‘[01m[KarrayMsgs[m[K’ is not captured
+   15 |         [01;31m[KarrayMsgs[m[K[arrayNum] = msg;
+      |         [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:14:90:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+   14 |     auto outputPublisherCallback = [numOfArrays, &array1Msg, &array2Msg, &outputPublisher[01;36m[K][m[K(size_t arrayNum, std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+      |                                                                                          [01;36m[K^[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:10:47:[m[K [01;36m[Knote: [m[K‘[01m[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::SharedPtr arrayMsgs [2][m[K’ declared here
+   10 |     std_msgs::msg::Int32MultiArray::SharedPtr [01;36m[KarrayMsgs[m[K[numOfArrays];
+      |                                               [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:17:34:[m[K [01;31m[Kerror: [m[K‘[01m[KmergedMsg[m[K’ is not captured
+   17 |         outputPublisher->publish([01;31m[KmergedMsg[m[K);
+      |                                  [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:14:90:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+   14 |     auto outputPublisherCallback = [numOfArrays, &array1Msg, &array2Msg, &outputPublisher[01;36m[K][m[K(size_t arrayNum, std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+      |                                                                                          [01;36m[K^[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:11:47:[m[K [01;36m[Knote: [m[K‘[01m[Kstd_msgs::msg::Int32MultiArray_<std::allocator<void> >::SharedPtr mergedMsg[m[K’ declared here
+   11 |     std_msgs::msg::Int32MultiArray::SharedPtr [01;36m[KmergedMsg[m[K;
+      |                                               [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:21:175:[m[K [01;31m[Kerror: [m[Kfound ‘[01m[K:[m[K’ in nested-name-specifier, expected ‘[01m[K::[m[K’
+   21 | rgerNode->create_subscription<std_msgs::msg::Int32MultiArray>("/input/array" + (i + 1), 10, [i, &outputPublisherCallback](const std_msgs[01;31m[K:[m[Kmsg::Int32MultiArray::SharedPtr msg) {
+      |                                                                                                                                         [01;31m[K^[m[K
+      |                                                                                                                                         [32m[K::[m[K
+gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

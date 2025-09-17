@@ -1,0 +1,79 @@
+[0.000000] (-) TimerEvent: {}
+[0.000349] (merge_arrays) JobQueued: {'identifier': 'merge_arrays', 'dependencies': OrderedDict()}
+[0.000374] (merge_arrays) JobStarted: {'identifier': 'merge_arrays'}
+[0.004413] (merge_arrays) JobProgress: {'identifier': 'merge_arrays', 'progress': 'cmake'}
+[0.004701] (merge_arrays) JobProgress: {'identifier': 'merge_arrays', 'progress': 'build'}
+[0.005033] (merge_arrays) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nairwhal/ros2_ws/build/merge_arrays', '--', '-j16', '-l16'], 'cwd': '/home/nairwhal/ros2_ws/build/merge_arrays', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('MAIL', '/var/mail/nairwhal'), ('USER', 'nairwhal'), ('XDG_SEAT', 'seat0'), ('SSH_AGENT_PID', '2873'), ('XDG_SESSION_TYPE', 'tty'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/nairwhal'), ('OLDPWD', '/home/nairwhal/ros2_ws/src'), ('DESKTOP_SESSION', 'xfce'), ('PANEL_GDK_CORE_DEVICE_EVENTS', '0'), ('HUSHLOGIN', 'FALSE'), ('ROS_PYTHON_VERSION', '3'), ('SYSTEMD_EXEC_PID', '1054'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/nairwhal/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nairwhal'), ('WINDOWID', '41943043'), ('JOURNAL_STREAM', '8:43034'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/rose:@/tmp/.ICE-unix/2835,unix/rose:/tmp/.ICE-unix/2835'), ('INVOCATION_ID', '68c36ff47aa1400e93cc957d129140e5'), ('XDG_MENU_PREFIX', 'xfce-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0.0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'XFCE'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/tmp/ssh-XXXXXXGZNQ1I/agent.2872'), ('AMENT_PREFIX_PATH', '/home/nairwhal/ros2_ws/install/merge_arrays:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('XDG_VTNR', '1'), ('PWD', '/home/nairwhal/ros2_ws/build/merge_arrays'), ('XDG_CONFIG_DIRS', '/etc/xdg'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/nairwhal/ros2_ws/install/merge_arrays:/opt/ros/humble')]), 'shell': False}
+[0.039740] (merge_arrays) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target merge_arrays_node\x1b[0m\n'}
+[0.053164] (merge_arrays) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o\x1b[0m\n'}
+[0.099931] (-) TimerEvent: {}
+[0.200072] (-) TimerEvent: {}
+[0.300234] (-) TimerEvent: {}
+[0.400400] (-) TimerEvent: {}
+[0.500566] (-) TimerEvent: {}
+[0.600733] (-) TimerEvent: {}
+[0.700903] (-) TimerEvent: {}
+[0.801074] (-) TimerEvent: {}
+[0.901243] (-) TimerEvent: {}
+[1.001418] (-) TimerEvent: {}
+[1.101606] (-) TimerEvent: {}
+[1.123659] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[1.123792] (merge_arrays) StderrLine: {'line': b'\x1b[01m\x1b[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:164:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kmsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.123857] (merge_arrays) StderrLine: {'line': b'    8 | cription<std_msgs::msg::Int32MultiArray>("/input/array1", 10, [](\x1b[01;35m\x1b[Kstd_msgs::msg::Int32MultiArray::SharedPtr msg\x1b[m\x1b[K) {});\n'}
+[1.123911] (merge_arrays) StderrLine: {'line': b'      |                                                                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[1.123963] (merge_arrays) StderrLine: {'line': b'\n'}
+[1.201688] (-) TimerEvent: {}
+[1.301857] (-) TimerEvent: {}
+[1.402026] (-) TimerEvent: {}
+[1.502198] (-) TimerEvent: {}
+[1.602377] (-) TimerEvent: {}
+[1.702554] (-) TimerEvent: {}
+[1.802729] (-) TimerEvent: {}
+[1.902908] (-) TimerEvent: {}
+[2.003082] (-) TimerEvent: {}
+[2.103262] (-) TimerEvent: {}
+[2.203440] (-) TimerEvent: {}
+[2.303619] (-) TimerEvent: {}
+[2.403808] (-) TimerEvent: {}
+[2.503974] (-) TimerEvent: {}
+[2.604136] (-) TimerEvent: {}
+[2.704298] (-) TimerEvent: {}
+[2.804460] (-) TimerEvent: {}
+[2.904621] (-) TimerEvent: {}
+[3.004784] (-) TimerEvent: {}
+[3.104944] (-) TimerEvent: {}
+[3.205106] (-) TimerEvent: {}
+[3.305267] (-) TimerEvent: {}
+[3.405428] (-) TimerEvent: {}
+[3.505592] (-) TimerEvent: {}
+[3.605752] (-) TimerEvent: {}
+[3.705915] (-) TimerEvent: {}
+[3.806090] (-) TimerEvent: {}
+[3.864104] (merge_arrays) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable merge_arrays_node\x1b[0m\n'}
+[3.906177] (-) TimerEvent: {}
+[4.006365] (-) TimerEvent: {}
+[4.045577] (merge_arrays) StdoutLine: {'line': b'[100%] Built target merge_arrays_node\n'}
+[4.055056] (merge_arrays) CommandEnded: {'returncode': 0}
+[4.055554] (merge_arrays) JobProgress: {'identifier': 'merge_arrays', 'progress': 'install'}
+[4.062779] (merge_arrays) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/nairwhal/ros2_ws/build/merge_arrays'], 'cwd': '/home/nairwhal/ros2_ws/build/merge_arrays', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('MAIL', '/var/mail/nairwhal'), ('USER', 'nairwhal'), ('XDG_SEAT', 'seat0'), ('SSH_AGENT_PID', '2873'), ('XDG_SESSION_TYPE', 'tty'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/nairwhal'), ('OLDPWD', '/home/nairwhal/ros2_ws/src'), ('DESKTOP_SESSION', 'xfce'), ('PANEL_GDK_CORE_DEVICE_EVENTS', '0'), ('HUSHLOGIN', 'FALSE'), ('ROS_PYTHON_VERSION', '3'), ('SYSTEMD_EXEC_PID', '1054'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/nairwhal/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nairwhal'), ('WINDOWID', '41943043'), ('JOURNAL_STREAM', '8:43034'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/rose:@/tmp/.ICE-unix/2835,unix/rose:/tmp/.ICE-unix/2835'), ('INVOCATION_ID', '68c36ff47aa1400e93cc957d129140e5'), ('XDG_MENU_PREFIX', 'xfce-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0.0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'XFCE'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/tmp/ssh-XXXXXXGZNQ1I/agent.2872'), ('AMENT_PREFIX_PATH', '/home/nairwhal/ros2_ws/install/merge_arrays:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('XDG_VTNR', '1'), ('PWD', '/home/nairwhal/ros2_ws/build/merge_arrays'), ('XDG_CONFIG_DIRS', '/etc/xdg'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/nairwhal/ros2_ws/install/merge_arrays:/opt/ros/humble')]), 'shell': False}
+[4.068516] (merge_arrays) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.068737] (merge_arrays) StdoutLine: {'line': b'-- Installing: /home/nairwhal/ros2_ws/install/merge_arrays/lib/merge_arrays/merge_arrays_node\n'}
+[4.077102] (merge_arrays) StdoutLine: {'line': b'-- Set runtime path of "/home/nairwhal/ros2_ws/install/merge_arrays/lib/merge_arrays/merge_arrays_node" to ""\n'}
+[4.077419] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/ament_index/resource_index/package_run_dependencies/merge_arrays\n'}
+[4.077499] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/ament_index/resource_index/parent_prefix_path/merge_arrays\n'}
+[4.077556] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/environment/ament_prefix_path.sh\n'}
+[4.077606] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/environment/ament_prefix_path.dsv\n'}
+[4.077651] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/environment/path.sh\n'}
+[4.077697] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/environment/path.dsv\n'}
+[4.077768] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/local_setup.bash\n'}
+[4.077809] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/local_setup.sh\n'}
+[4.077849] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/local_setup.zsh\n'}
+[4.077888] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/local_setup.dsv\n'}
+[4.077927] (merge_arrays) StdoutLine: {'line': b'-- Installing: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/package.dsv\n'}
+[4.077967] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/ament_index/resource_index/packages/merge_arrays\n'}
+[4.078007] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/cmake/merge_arraysConfig.cmake\n'}
+[4.078047] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/cmake/merge_arraysConfig-version.cmake\n'}
+[4.078086] (merge_arrays) StdoutLine: {'line': b'-- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/package.xml\n'}
+[4.078917] (merge_arrays) CommandEnded: {'returncode': 0}
+[4.087469] (merge_arrays) JobEnded: {'identifier': 'merge_arrays', 'rc': 0}
+[4.087969] (-) EventReactorShutdown: {}

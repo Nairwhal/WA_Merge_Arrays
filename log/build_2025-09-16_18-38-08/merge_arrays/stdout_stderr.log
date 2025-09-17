@@ -1,0 +1,15 @@
+[35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:46:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing Int32MultiArray = struct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kdim[m[K’
+   46 |         mergedMsg.[01;31m[Kdim[m[K[0].label = "array";
+      |                   [01;31m[K^~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:47:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing Int32MultiArray = struct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kdim[m[K’
+   47 |         mergedMsg.[01;31m[Kdim[m[K[0].size = mergedSize;
+      |                   [01;31m[K^~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:48:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing Int32MultiArray = struct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kdim[m[K’
+   48 |         mergedMsg.[01;31m[Kdim[m[K[0].stride = 1;
+      |                   [01;31m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

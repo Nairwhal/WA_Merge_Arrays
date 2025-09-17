@@ -1,0 +1,10 @@
+[0.006s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.031s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.041s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[1.109s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Ksize_t insertArr(std::vector<int32_arr>&, int32_arr)[m[K’:
+[1.109s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:23:37:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator<[m[K’ (operand types are ‘[01m[K__gnu_cxx::__alloc_traits<std::allocator<int32_arr>, int32_arr>::value_type[m[K’ {aka ‘[01m[Kint32_arr[m[K’} and ‘[01m[Kint32_arr[m[K’)
+[1.110s]    23 |         if(currentSmallests[middle] < newNum) {
+[2.265s] gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+[2.266s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+[2.266s] gmake: *** [Makefile:146: all] Error 2
+[2.268s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16

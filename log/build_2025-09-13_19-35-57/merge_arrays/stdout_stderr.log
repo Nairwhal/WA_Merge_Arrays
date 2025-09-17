@@ -1,0 +1,24 @@
+[35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:156:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kauto[m[K’
+    5 | > array1Subscriber = rclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array1", ([01;31m[Kauto[m[K) ([](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+      |                                                                                                          [01;31m[K^~~~[m[K
+
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:214:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    5 | n<std_msgs::msg::Int32MultiArray>("/input/array1", (auto) ([]([01;35m[Kconst std_msgs::msg::Int32MultiArray::SharedPtr msg[m[K) {
+      |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:215:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    8 | <std_msgs::msg::Int32MultiArray>("/input/array2", (void*) ([]([01;35m[Kconst std_msgs::msg::Int32MultiArray::SharedPtr msg[m[K) {
+      |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:155:[m[K [01;31m[Kerror: [m[Kinvalid cast from type ‘[01m[Kmain(int, char**)::<lambda(std_msgs::msg::Int32MultiArray_<std::allocator<void> >::SharedPtr)>[m[K’ to type ‘[01m[Kvoid*[m[K’
+    8 | y> array2Subscriber = rclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array2", (void*) ([](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+
+gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

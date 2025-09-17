@@ -1,0 +1,27 @@
+[0.005s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.032s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.044s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[1.137s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[1.137s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:156:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kauto[m[K’
+[1.137s]     5 | > array1Subscriber = rclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array1", ([01;31m[Kauto[m[K) [](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.137s]       |                                                                                                          [01;31m[K^~~~[m[K
+[1.137s] 
+[1.137s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[1.138s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:213:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.138s]     5 | on<std_msgs::msg::Int32MultiArray>("/input/array1", (auto) []([01;35m[Kconst std_msgs::msg::Int32MultiArray::SharedPtr msg[m[K) {
+[1.138s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[1.138s] 
+[1.138s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[1.138s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:156:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kauto[m[K’
+[1.138s]     8 | > array2Subscriber = rclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array2", ([01;31m[Kauto[m[K) [](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.138s]       |                                                                                                          [01;31m[K^~~~[m[K
+[1.138s] 
+[1.138s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[1.138s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:213:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.138s]     8 | on<std_msgs::msg::Int32MultiArray>("/input/array2", (auto) []([01;35m[Kconst std_msgs::msg::Int32MultiArray::SharedPtr msg[m[K) {
+[1.138s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[1.138s] 
+[1.338s] gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+[1.339s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+[1.339s] gmake: *** [Makefile:146: all] Error 2
+[1.341s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16

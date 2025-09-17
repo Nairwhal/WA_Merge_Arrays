@@ -1,0 +1,18 @@
+[0.006s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.038s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.048s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[1.113s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[1.113s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:12:10:[m[K [01;31m[Kerror: [m[K‘[01m[Ksharedptr[m[K’ is not a member of ‘[01m[Kstd[m[K’; did you mean ‘[01m[Kshared_ptr[m[K’?
+[1.113s]    12 |     std::[01;31m[Ksharedptr[m[K<std_msgs::msgs::Int32MultiArray> arraySubscribers[numOfArrays];
+[1.113s]       |          [01;31m[K^~~~~~~~~[m[K
+[1.113s]       |          [32m[Kshared_ptr[m[K
+[1.113s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:12:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs::msgs[m[K’ has not been declared
+[1.113s]    12 |     std::sharedptr<std_msgs::[01;31m[Kmsgs[m[K::Int32MultiArray> arraySubscribers[numOfArrays];
+[1.113s]       |                              [01;31m[K^~~~[m[K
+[1.116s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:12:53:[m[K [01;31m[Kerror: [m[K‘[01m[KarraySubscribers[m[K’ was not declared in this scope
+[1.116s]    12 |     std::sharedptr<std_msgs::msgs::Int32MultiArray> [01;31m[KarraySubscribers[m[K[numOfArrays];
+[1.116s]       |                                                     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.250s] gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+[2.250s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+[2.250s] gmake: *** [Makefile:146: all] Error 2
+[2.252s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16

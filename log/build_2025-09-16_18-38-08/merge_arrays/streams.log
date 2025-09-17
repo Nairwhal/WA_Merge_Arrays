@@ -1,0 +1,17 @@
+[0.006s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.035s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.045s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[1.119s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[1.120s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:46:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing Int32MultiArray = struct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kdim[m[K’
+[1.120s]    46 |         mergedMsg.[01;31m[Kdim[m[K[0].label = "array";
+[1.120s]       |                   [01;31m[K^~~[m[K
+[1.120s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:47:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing Int32MultiArray = struct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kdim[m[K’
+[1.120s]    47 |         mergedMsg.[01;31m[Kdim[m[K[0].size = mergedSize;
+[1.120s]       |                   [01;31m[K^~~[m[K
+[1.120s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:48:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing Int32MultiArray = struct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct std_msgs::msg::Int32MultiArray_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kdim[m[K’
+[1.120s]    48 |         mergedMsg.[01;31m[Kdim[m[K[0].stride = 1;
+[1.120s]       |                   [01;31m[K^~~[m[K
+[2.260s] gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+[2.260s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+[2.260s] gmake: *** [Makefile:146: all] Error 2
+[2.263s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16

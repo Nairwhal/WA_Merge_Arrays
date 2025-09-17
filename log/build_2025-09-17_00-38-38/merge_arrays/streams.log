@@ -1,0 +1,26 @@
+[0.006s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.039s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.053s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[4.054s] [100%] [32m[1mLinking CXX executable merge_arrays_node[0m
+[4.240s] [100%] Built target merge_arrays_node
+[4.250s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[4.257s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/nairwhal/ros2_ws/build/merge_arrays
+[4.263s] -- Install configuration: ""
+[4.263s] -- Installing: /home/nairwhal/ros2_ws/install/merge_arrays/lib/merge_arrays/merge_arrays_node
+[4.271s] -- Set runtime path of "/home/nairwhal/ros2_ws/install/merge_arrays/lib/merge_arrays/merge_arrays_node" to ""
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/ament_index/resource_index/package_run_dependencies/merge_arrays
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/ament_index/resource_index/parent_prefix_path/merge_arrays
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/environment/ament_prefix_path.sh
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/environment/ament_prefix_path.dsv
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/environment/path.sh
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/environment/path.dsv
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/local_setup.bash
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/local_setup.sh
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/local_setup.zsh
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/local_setup.dsv
+[4.272s] -- Installing: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/package.dsv
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/ament_index/resource_index/packages/merge_arrays
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/cmake/merge_arraysConfig.cmake
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/cmake/merge_arraysConfig-version.cmake
+[4.272s] -- Up-to-date: /home/nairwhal/ros2_ws/install/merge_arrays/share/merge_arrays/package.xml
+[4.274s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/nairwhal/ros2_ws/build/merge_arrays

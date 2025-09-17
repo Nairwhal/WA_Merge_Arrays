@@ -1,0 +1,15 @@
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:36:109:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+   36 | | arrayIndices[j] >= sizeof(arrayMsgs[j]->data) / sizeof(int32_t[01;31m[K)[m[K {
+      |                                                                 [01;31m[K^[m[K
+
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:36:110:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K{[m[K’ token
+   36 | | arrayIndices[j] >= sizeof(arrayMsgs[j]->data) / sizeof(int32_t)[01;31m[K [m[K[32m[K{[m[K
+      |                                                                  [01;31m[K^[m[K[32m[K~[m[K
+      |                                                                  [32m[K)[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:44:13:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K}[m[K’ token
+   44 |             [01;31m[K}[m[K
+      |             [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

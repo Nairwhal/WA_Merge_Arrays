@@ -1,0 +1,118 @@
+[0.006s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.037s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.047s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[1.112s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[1.112s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:156:[m[K [01;31m[Kerror: [m[Kcapture of non-variable ‘[01m[Krclcpp[m[K’
+[1.112s]     5 | > array1Subscriber = rclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array1", [[01;31m[Krclcpp[m[K::Node](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.112s]       |                                                                                                          [01;31m[K^~~~~~[m[K
+[1.112s] 
+[1.112s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:34[m[K,
+[1.112s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34[m[K,
+[1.112s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[1.112s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[1.112s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[1.112s]                  from [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1[m[K:
+[1.112s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/init_options.hpp:24:11:[m[K [01;36m[Knote: [m[K‘[01m[Knamespace rclcpp { }[m[K’ declared here
+[1.113s]    24 | namespace [01;36m[Krclcpp[m[K
+[1.113s]       |           [01;36m[K^~~~~~[m[K
+[1.113s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:162:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ before ‘[01m[K::[m[K’ token
+[1.113s]     5 | y1Subscriber = rclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array1", [rclcpp[01;31m[K:[m[K[32m[K:[m[KNode](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.113s]       |                                                                                                          [01;31m[K^[m[K[32m[K~[m[K
+[1.113s]       |                                                                                                          [32m[K,[m[K
+[1.113s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:162:[m[K [01;31m[Kerror: [m[Kexpected identifier before ‘[01m[K::[m[K’ token
+[1.113s]     5 | y1Subscriber = rclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array1", [rclcpp[01;31m[K::[m[KNode](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.113s]       |                                                                                                          [01;31m[K^~[m[K
+[1.113s] 
+[1.113s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[1.113s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:218:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.113s]     5 | d_msgs::msg::Int32MultiArray>("/input/array1", [rclcpp::Node]([01;35m[Kconst std_msgs::msg::Int32MultiArray::SharedPtr msg[m[K) {
+[1.113s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[1.113s] 
+[1.113s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[1.113s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:137:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>(const char [14], main(int, char**)::<lambda(std_msgs::msg::Int32MultiArray_<std::allocator<void> >::SharedPtr)>)[m[K’
+[1.113s]     5 | sg::Int32MultiArray> array1Subscriber = [01;31m[Krclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array1", [rclcpp::Node](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {[m[K
+[1.114s]       |                                         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.114s] 
+[1.114s]     6 | 
+[1.114s]       |                                                                                                           
+[1.114s] 
+[1.114s]     7 | 
+[1.114s]       |                                                                                                           
+[1.114s] 
+[1.114s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[1.114s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[1.114s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[1.114s]                  from [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1[m[K:
+[1.114s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+[1.114s]   219 |   [01;36m[Kcreate_subscription[m[K(
+[1.114s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[1.114s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[1.114s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:5:137:[m[K [01;36m[Knote: [m[K  candidate expects 5 arguments, 2 provided
+[1.114s]     5 | sg::Int32MultiArray> array1Subscriber = [01;36m[Krclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array1", [rclcpp::Node](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {[m[K
+[1.114s]       |                                         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.114s] 
+[1.114s]     6 | 
+[1.114s]       |                                                                                                           
+[1.114s] 
+[1.114s]     7 | 
+[1.115s]       |                                                                                                           
+[1.115s] 
+[1.115s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:156:[m[K [01;31m[Kerror: [m[Kcapture of non-variable ‘[01m[Krclcpp[m[K’
+[1.115s]     8 | > array2Subscriber = rclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array2", [[01;31m[Krclcpp[m[K::Node](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.115s]       |                                                                                                          [01;31m[K^~~~~~[m[K
+[1.115s] 
+[1.115s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:34[m[K,
+[1.115s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34[m[K,
+[1.115s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[1.115s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[1.115s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[1.115s]                  from [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1[m[K:
+[1.115s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/init_options.hpp:24:11:[m[K [01;36m[Knote: [m[K‘[01m[Knamespace rclcpp { }[m[K’ declared here
+[1.115s]    24 | namespace [01;36m[Krclcpp[m[K
+[1.115s]       |           [01;36m[K^~~~~~[m[K
+[1.115s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:162:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ before ‘[01m[K::[m[K’ token
+[1.115s]     8 | y2Subscriber = rclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array2", [rclcpp[01;31m[K:[m[K[32m[K:[m[KNode](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.115s]       |                                                                                                          [01;31m[K^[m[K[32m[K~[m[K
+[1.115s]       |                                                                                                          [32m[K,[m[K
+[1.115s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:162:[m[K [01;31m[Kerror: [m[Kexpected identifier before ‘[01m[K::[m[K’ token
+[1.115s]     8 | y2Subscriber = rclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array2", [rclcpp[01;31m[K::[m[KNode](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.115s]       |                                                                                                          [01;31m[K^~[m[K
+[1.115s] 
+[1.115s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[1.115s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:218:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.116s]     8 | d_msgs::msg::Int32MultiArray>("/input/array2", [rclcpp::Node]([01;35m[Kconst std_msgs::msg::Int32MultiArray::SharedPtr msg[m[K) {
+[1.116s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[1.116s] 
+[1.116s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[1.116s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:137:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>(const char [14], main(int, char**)::<lambda(std_msgs::msg::Int32MultiArray_<std::allocator<void> >::SharedPtr)>)[m[K’
+[1.116s]     8 | sg::Int32MultiArray> array2Subscriber = [01;31m[Krclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array2", [rclcpp::Node](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {[m[K
+[1.116s]       |                                         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.116s] 
+[1.116s]     9 | 
+[1.116s]       |                                                                                                           
+[1.116s] 
+[1.116s]    10 | 
+[1.116s]       |                                                                                                           
+[1.116s] 
+[1.116s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[1.116s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[1.116s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[1.116s]                  from [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1[m[K:
+[1.116s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+[1.116s]   219 |   [01;36m[Kcreate_subscription[m[K(
+[1.116s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[1.116s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[1.116s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:8:137:[m[K [01;36m[Knote: [m[K  candidate expects 5 arguments, 2 provided
+[1.116s]     8 | sg::Int32MultiArray> array2Subscriber = [01;36m[Krclcpp::Node::create_subscription<std_msgs::msg::Int32MultiArray>("/input/array2", [rclcpp::Node](const std_msgs::msg::Int32MultiArray::SharedPtr msg) {[m[K
+[1.116s]       |                                         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.117s] 
+[1.117s]     9 | 
+[1.117s]       |                                                                                                           
+[1.117s] 
+[1.117s]    10 | 
+[1.117s]       |                                                                                                           
+[1.117s] 
+[1.310s] gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+[1.310s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+[1.310s] gmake: *** [Makefile:146: all] Error 2
+[1.313s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16

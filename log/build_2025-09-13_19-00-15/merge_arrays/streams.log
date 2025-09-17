@@ -1,0 +1,23 @@
+[0.006s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.024s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.098s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.133s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.133s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/nairwhal/ros2_ws/src/merge_arrays/include>
+[0.134s] -- Configured cppcheck exclude dirs and/or files: 
+[0.134s] -- Added test 'lint_cmake' to check CMake code style
+[0.134s] -- Added test 'uncrustify' to check C / C++ code style
+[0.134s] -- Configured uncrustify additional arguments: 
+[0.134s] -- Added test 'xmllint' to check XML markup files
+[0.136s] -- Configuring done
+[0.138s] -- Generating done
+[0.140s] -- Build files have been written to: /home/nairwhal/ros2_ws/build/merge_arrays
+[0.152s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.160s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[0.166s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Krclcpp/rclcpp.hpp: No such file or directory
+[0.166s]     1 | #include [01;31m[K"rclcpp/rclcpp.hpp"[m[K
+[0.166s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[0.166s] compilation terminated.
+[0.166s] gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+[0.167s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+[0.167s] gmake: *** [Makefile:146: all] Error 2
+[0.169s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16

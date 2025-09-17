@@ -1,0 +1,16 @@
+[35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Ksize_t insert(std::vector<int>&, int32_t)[m[K’:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:7:20:[m[K [01;31m[Kerror: [m[K‘[01m[KsizeOf[m[K’ was not declared in this scope; did you mean ‘[01m[Ksize_t[m[K’?
+    7 |     size_t right = [01;31m[KsizeOf[m[K(currentSmallests) / sizeOf(int32_t) - 1;
+      |                    [01;31m[K^~~~~~[m[K
+      |                    [32m[Ksize_t[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:7:61:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+    7 |     size_t right = sizeOf(currentSmallests) / sizeOf(int32_t[01;31m[K)[m[K - 1;
+      |                                                             [01;31m[K^[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:20:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass std::vector<int>[m[K’ has no member named ‘[01m[Kadd[m[K’
+   20 |     currentSmallests.[01;31m[Kadd[m[K(middle, newNum);
+      |                      [01;31m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

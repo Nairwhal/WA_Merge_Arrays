@@ -1,0 +1,36 @@
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:22:47:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+   22 |             mergedSize += sizeof(arrayMsgs[i].[01;31m[Kdata[m[K) / sizeof(arrayMsgs[i].data[0]);
+      |                                               [01;31m[K^~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:22:75:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+   22 | edSize += sizeof(arrayMsgs[i].data) / sizeof(arrayMsgs[i].[01;31m[Kdata[m[K[0]);
+      |                                                           [01;31m[K^~~~[m[K
+
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:28:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kint32[m[K’ was not declared in this scope
+   28 |             [01;31m[Kint32[m[K smallestNum = Int32.MaxValue;
+      |             [01;31m[K^~~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:31:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+   31 |               if(arrayIndices[j] >= sizeof(arrayMsgs[j].[01;31m[Kdata[m[K) / sizeof(arrayMsgs[j].data[0])) {
+      |                                                         [01;31m[K^~~~[m[K
+
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:31:87:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+   31 | s[j] >= sizeof(arrayMsgs[j].data) / sizeof(arrayMsgs[j].[01;31m[Kdata[m[K[0])) {
+      |                                                         [01;31m[K^~~~[m[K
+
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:35:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+   35 |                 if(arrayMsgs[j].[01;31m[Kdata[m[K[arrayIndices[j]] < smallestNum) {
+      |                                 [01;31m[K^~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:35:57:[m[K [01;31m[Kerror: [m[K‘[01m[KsmallestNum[m[K’ was not declared in this scope; did you mean ‘[01m[KsmallestIndex[m[K’?
+   35 |                 if(arrayMsgs[j].data[arrayIndices[j]] < [01;31m[KsmallestNum[m[K) {
+      |                                                         [01;31m[K^~~~~~~~~~~[m[K
+      |                                                         [32m[KsmallestIndex[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:36:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing SharedPtr = class std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’ {aka ‘[01m[Kclass std::shared_ptr<std_msgs::msg::Int32MultiArray_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+   36 |                     smallestNum = arrayMsgs[j].[01;31m[Kdata[m[K[arrayIndices[j]];
+      |                                                [01;31m[K^~~~[m[K
+[01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:41:33:[m[K [01;31m[Kerror: [m[K‘[01m[KsmallestNum[m[K’ was not declared in this scope; did you mean ‘[01m[KsmallestIndex[m[K’?
+   41 |             mergedMsg.data[i] = [01;31m[KsmallestNum[m[K;
+      |                                 [01;31m[K^~~~~~~~~~~[m[K
+      |                                 [32m[KsmallestIndex[m[K
+gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

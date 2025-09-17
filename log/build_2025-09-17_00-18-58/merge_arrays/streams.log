@@ -1,0 +1,33 @@
+[0.006s] Invoking command in '/home/nairwhal/ros2_ws/build/merge_arrays': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
+[0.035s] [35m[1mConsolidate compiler generated dependencies of target merge_arrays_node[0m
+[0.045s] [ 50%] [32mBuilding CXX object CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o[0m
+[1.116s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:17:8:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[KinsertArr[m[K’
+[1.116s]    17 | size_t [01;31m[KinsertArr[m[K(std::vector<int32_arr> &currentSmallests, int32_arr &newNum) {
+[1.116s]       |        [01;31m[K^~~~~~~~~[m[K
+[1.122s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[1.122s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:47:93:[m[K [01;31m[Kerror: [m[K‘[01m[KinsertArr[m[K’ was not declared in this scope
+[1.123s]    47 |     auto outputPublisherCallback = [numOfArrays, &arrayMsgs, &mergedMsg, &outputPublisher, &[01;31m[KinsertArr[m[K](size_t arrayNum, std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.123s]       |                                                                                             [01;31m[K^~~~~~~~~[m[K
+[1.124s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:[m[K In lambda function:
+[1.124s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:56:17:[m[K [01;31m[Kerror: [m[K‘[01m[KinsertArr[m[K’ is not captured
+[1.124s]    56 |                 [01;31m[KinsertArr[m[K(currentSmallests, int32_arr(arrayMsgs[i]->data[0], i, 0));
+[1.124s]       |                 [01;31m[K^~~~~~~~~[m[K
+[1.125s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:47:102:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[1.125s]    47 |     auto outputPublisherCallback = [numOfArrays, &arrayMsgs, &mergedMsg, &outputPublisher, &insertArr[01;36m[K][m[K(size_t arrayNum, std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.125s]       |                                                                                                      [01;36m[K^[m[K
+[1.125s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:47:93:[m[K [01;36m[Knote: [m[K‘[01m[K<typeprefixerror>insertArr[m[K’ declared here
+[1.125s]    47 |     auto outputPublisherCallback = [numOfArrays, &arrayMsgs, &mergedMsg, &outputPublisher, &[01;36m[KinsertArr[m[K](size_t arrayNum, std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.125s]       |                                                                                             [01;36m[K^~~~~~~~~[m[K
+[1.125s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:68:13:[m[K [01;31m[Kerror: [m[K‘[01m[KinsertArr[m[K’ is not captured
+[1.125s]    68 |             [01;31m[KinsertArr[m[K(currentSmallests, temp);
+[1.125s]       |             [01;31m[K^~~~~~~~~[m[K
+[1.125s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:47:102:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[1.125s]    47 |     auto outputPublisherCallback = [numOfArrays, &arrayMsgs, &mergedMsg, &outputPublisher, &insertArr[01;36m[K][m[K(size_t arrayNum, std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.125s]       |                                                                                                      [01;36m[K^[m[K
+[1.125s] [01m[K/home/nairwhal/ros2_ws/src/merge_arrays/src/merge_arrays_node.cpp:47:93:[m[K [01;36m[Knote: [m[K‘[01m[K<typeprefixerror>insertArr[m[K’ declared here
+[1.125s]    47 |     auto outputPublisherCallback = [numOfArrays, &arrayMsgs, &mergedMsg, &outputPublisher, &[01;36m[KinsertArr[m[K](size_t arrayNum, std_msgs::msg::Int32MultiArray::SharedPtr msg) {
+[1.125s]       |                                                                                             [01;36m[K^~~~~~~~~[m[K
+[2.269s] gmake[2]: *** [CMakeFiles/merge_arrays_node.dir/build.make:76: CMakeFiles/merge_arrays_node.dir/src/merge_arrays_node.cpp.o] Error 1
+[2.269s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/merge_arrays_node.dir/all] Error 2
+[2.269s] gmake: *** [Makefile:146: all] Error 2
+[2.271s] Invoked command in '/home/nairwhal/ros2_ws/build/merge_arrays' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nairwhal/ros2_ws/build/merge_arrays -- -j16 -l16
